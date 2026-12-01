@@ -23,7 +23,7 @@ imageUrl: articles/images/go-for-the-fat-anne-fleck/1796149807644-0-book-cover.j
 
 ## I. Nowe tłuste prawdy
 
-### Biografia tłustego błędu, który sprawia, że jesteśmy chorzy
+## Biografia tłustego błędu, który sprawia, że jesteśmy chorzy
 
 - Masajowie i Eskimosi jedzą tłusto, a mimo to są bardzo zdrowi.
 - Nie wszystkie kalorie są takie same (np. cola i orzechy).
@@ -82,7 +82,7 @@ imageUrl: articles/images/go-for-the-fat-anne-fleck/1796149807644-0-book-cover.j
 
 ## II. Uzdrawiająca moc tłuszczu
 
-### Głowa i układ nerwowy
+## Głowa i układ nerwowy
 
 - Żarówki LED emitują zbyt intensywne niebieskie światło oddziałujące na siatkówkę; zaleca się dużo naturalnego światła i suplementację omega-3.
 - Przy migrenie korzystne jest regularne spożywanie posiłków.
@@ -137,8 +137,6 @@ imageUrl: articles/images/go-for-the-fat-anne-fleck/1796149807644-0-book-cover.j
 - Omega-3: olej lniany, oliwa wzbogacona kwasami DHA/EPA z morskich alg.
 
 ## III. Portret tłustych produktów spożywczych
-
-### Portret tłustych produktów spożywczych
 
 - Unikaj produktów z oznaczeniami: „tłuszcze roślinne”, „częściowo utwardzone tłuszcze”, „utwardzone tłuszcze”.
 - Ogranicz oleje bogate w omega-6: krokoszowy, z pestek winogron, kukurydziany, słonecznikowy.
