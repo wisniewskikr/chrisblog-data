@@ -23,7 +23,7 @@ imageUrl: articles/images/go-for-the-fat-anne-fleck/1796149807644-0-book-cover.j
 
 ## I. New fat truths
 
-### Biography of the fat mistake that makes us sick
+## Biography of the fat mistake that makes us sick
 
 - The Maasai and Inuit eat a high-fat diet and are very healthy.
 - Not all calories are equal (e.g. cola versus nuts).
@@ -82,7 +82,7 @@ imageUrl: articles/images/go-for-the-fat-anne-fleck/1796149807644-0-book-cover.j
 
 ## II. The healing power of fat
 
-### Head and nervous system
+## Head and nervous system
 
 - LED bulbs emit excessively intense blue light that affects the retina; plenty of natural light and omega-3 supplementation are recommended.
 - For migraines, eating meals at regular times is beneficial.
@@ -137,8 +137,6 @@ imageUrl: articles/images/go-for-the-fat-anne-fleck/1796149807644-0-book-cover.j
 - Omega-3 sources: flaxseed oil, olive oil enriched with DHA/EPA from marine algae.
 
 ## III. Portrait of fatty food products
-
-### Portrait of fatty food products
 
 - Avoid products labelled: "vegetable fats", "partially hydrogenated fats", "hydrogenated fats".
 - Reduce oils high in omega-6: safflower, grape seed, corn and sunflower oil.
