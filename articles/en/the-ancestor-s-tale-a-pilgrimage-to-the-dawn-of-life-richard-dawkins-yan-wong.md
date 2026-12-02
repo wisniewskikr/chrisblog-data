@@ -12,7 +12,7 @@ author: Chris
 date: '2021-06-13'
 category: books
 tags:
-- Popular science
+- Biology
 status: PUBLISHED
 imageUrl: articles/images/the-ancestor-s-tale-a-pilgrimage-to-the-dawn-of-life-richard-dawkins-yan-wong/1794594823083-0-book-cover.jpg
 ---
