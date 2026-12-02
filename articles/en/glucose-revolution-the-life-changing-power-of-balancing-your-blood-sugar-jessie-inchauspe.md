@@ -12,8 +12,8 @@ author: Chris
 date: '2025-09-28'
 category: books
 tags:
-- Health, medicine
-- Popular science
+- Nutrition
+- Health
 status: PUBLISHED
 imageUrl: articles/images/glucose-revolution-the-life-changing-power-of-balancing-your-blood-sugar-jessie-inchauspe/1794323884553-0-book-cover.jpg
 ---
