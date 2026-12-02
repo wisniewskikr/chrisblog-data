@@ -13,8 +13,8 @@ author: Chris
 date: '2022-07-31'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/the-art-of-conscious-living-nathaniel-branden/1795026362964-0-book-cover.jpg
 ---
