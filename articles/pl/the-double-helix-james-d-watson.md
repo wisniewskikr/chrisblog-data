@@ -12,9 +12,9 @@ author: Chris
 date: '2023-10-24'
 category: books
 tags:
-- Popularnonaukowa
-- Biografia, autobiografia, pamiętnik
-- Nauki przyrodnicze (fizyka, chemia, biologia, itd.)
+- Genetyka
+- Biologia
+- Biografia
 status: PUBLISHED
 imageUrl: articles/images/the-double-helix-james-d-watson/1796234672313-0-book-cover.jpg
 ---
