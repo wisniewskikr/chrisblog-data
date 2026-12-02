@@ -1,5 +1,5 @@
 ---
-title: 'THE THIRD WAVE: An Entrepreneur''s Vision of the Future – Steve Case'
+title: 'The Third Wave: An Entrepreneur''s Vision of the Future – Steve Case'
 description: |-
   Drawing on his decades of experience as a pioneer in entrepreneurship and investing, Steve Case declares that we are entering a new era. The third wave of the internet is coming, which will radically transform the most important sectors of the economy and lead to a revival of entrepreneurship.
 
