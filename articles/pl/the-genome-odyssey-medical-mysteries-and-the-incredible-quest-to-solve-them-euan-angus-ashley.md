@@ -12,7 +12,8 @@ author: Chris
 date: '2021-09-07'
 category: books
 tags:
-- Popularnonaukowa
+- Genetyka
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/the-genome-odyssey-medical-mysteries-and-the-incredible-quest-to-solve-them-euan-angus-ashley/1794323507531-0-book-cover.jpg
 ---
