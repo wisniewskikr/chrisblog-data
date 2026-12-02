@@ -9,10 +9,8 @@ author: Chris
 date: '2021-05-05'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
-- Nauki przyrodnicze (fizyka, chemia, biologia, itd.)
-- Literatura faktu
+- Biologia
+- Genetyka
 status: PUBLISHED
 imageUrl: articles/images/river-of-genes-a-darwinian-vision-of-life-richard-dawkins/1796064366419-0-book-cover.jpg
 ---
