@@ -14,8 +14,7 @@ author: Chris
 date: '2024-07-22'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/how-minds-change-the-surprising-science-of-belief-opinion-and-persuasion-david-mcraney/1794498308470-0-book-cover.jpg
 ---
