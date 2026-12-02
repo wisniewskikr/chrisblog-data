@@ -13,8 +13,8 @@ author: Chris
 date: '2023-10-06'
 category: books
 tags:
-- Biografia, autobiografia, pamiętnik
-- Literatura faktu
+- Biografia
+- Historia
 status: PUBLISHED
 imageUrl: articles/images/leonardo-da-vinci-walter-isaacson/1794496393081-0-book-cover.jpg
 ---
