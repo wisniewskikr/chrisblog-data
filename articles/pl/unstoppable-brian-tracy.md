@@ -14,8 +14,7 @@ author: Chris
 date: '2026-08-21'
 category: books
 tags:
-- Biznes, finanse
-- Popularnonaukowa
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/unstoppable-brian-tracy/1794594198574-0-book-cover.jpg
 ---
