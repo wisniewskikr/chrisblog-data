@@ -11,8 +11,7 @@ author: Chris
 date: '2020-08-09'
 category: books
 tags:
-- History
-- Popular science
+- Biography
 status: PUBLISHED
 imageUrl: articles/images/henryk-sienkiewicz-we-don-t-know-kamil-kartasinski/1794592229440-0-book-cover.jpg
 ---
