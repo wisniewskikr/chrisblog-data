@@ -9,8 +9,8 @@ author: Chris
 date: '2021-03-30'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Socjologia
+- Relacje
 status: PUBLISHED
 imageUrl: articles/images/when-strangers-meet-how-people-you-dont-know-can-transform-you-kio-stark/1795027862936-0-book-cover.jpg
 ---
