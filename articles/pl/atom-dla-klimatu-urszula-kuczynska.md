@@ -11,7 +11,8 @@ author: Chris
 date: '2022-05-31'
 category: books
 tags:
-- Popularnonaukowa
+- Ekologia
+- Technologia
 status: PUBLISHED
 imageUrl: articles/images/atom-dla-klimatu-urszula-kuczynska/1794310922479-0-book-cover.jpg
 ---
