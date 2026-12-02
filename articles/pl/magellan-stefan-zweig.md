@@ -9,8 +9,8 @@ author: Chris
 date: '2026-10-09'
 category: books
 tags:
-- Biografia, autobiografia, pamiętnik
-- Literatura faktu
+- Biografia
+- Historia
 status: PUBLISHED
 imageUrl: articles/images/magellan-stefan-zweig/1794496659016-0-book-cover.jpg
 ---
