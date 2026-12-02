@@ -17,7 +17,7 @@ author: Chris
 date: '2021-06-21'
 category: books
 tags:
-- Poradniki
+- Relacje
 status: PUBLISHED
 imageUrl: articles/images/a-collection-of-male-female-guides-alan-coleger-elisabeth-coleger/1795027814977-0-book-cover.jpg
 ---
