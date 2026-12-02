@@ -9,7 +9,7 @@ author: Chris
 date: '2021-04-21'
 category: books
 tags:
-- Popular science
+- Astronomy
 status: PUBLISHED
 imageUrl: articles/images/cosmos-possible-worlds-ann-druyan/1794495964005-0-book-cover.jpg
 ---
