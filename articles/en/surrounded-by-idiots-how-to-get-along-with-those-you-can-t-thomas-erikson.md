@@ -14,7 +14,8 @@ author: Chris
 date: '2021-11-01'
 category: books
 tags:
-- Self-help / how-to guides
+- Psychology
+- Relationships
 status: PUBLISHED
 imageUrl: articles/images/surrounded-by-idiots-how-to-get-along-with-those-you-can-t-thomas-erikson/1794595056232-0-book-cover.jpg
 ---
