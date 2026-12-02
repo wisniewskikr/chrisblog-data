@@ -11,7 +11,6 @@ date: '2025-10-24'
 category: books
 tags:
 - History
-- Popular science
 status: PUBLISHED
 imageUrl: articles/images/24-hours-in-the-viking-world-kirsten-wolf/1795027395222-0-book-cover.jpg
 ---
