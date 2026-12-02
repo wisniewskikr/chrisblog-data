@@ -13,8 +13,8 @@ author: Chris
 date: '2023-11-05'
 category: books
 tags:
-- Astronomy, astrophysics
-- Popular science
+- Astronomy
+- Physics
 status: PUBLISHED
 imageUrl: articles/images/a-briefer-history-of-time-stephen-hawking-leonard-mlodinow/1794491446789-0-book-cover.jpg
 ---
