@@ -10,8 +10,7 @@ author: Chris
 date: '2024-02-21'
 category: books
 tags:
-- Natural sciences (physics, chemistry, biology, etc.)
-- Popular science
+- Physics
 status: PUBLISHED
 imageUrl: articles/images/the-world-according-to-physics-jim-al-khalili/1795026186651-0-book-cover.jpg
 ---
