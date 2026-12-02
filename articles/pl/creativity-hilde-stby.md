@@ -10,8 +10,8 @@ author: Chris
 date: '2023-05-31'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Neuronauka
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/creativity-hilde-stby/1794315799698-0-book-cover.jpg
 ---
