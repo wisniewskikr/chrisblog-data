@@ -11,7 +11,8 @@ author: Chris
 date: '2026-06-08'
 category: books
 tags:
-- Popular science
+- Psychology
+- Sociology
 status: PUBLISHED
 imageUrl: articles/images/we-all-do-it-or-a-short-story-about-straying-from-the-truth-dawid-mysliwiec/1794498011735-0-book-cover.jpg
 ---
