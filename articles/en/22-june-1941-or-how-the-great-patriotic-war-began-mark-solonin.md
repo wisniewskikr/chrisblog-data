@@ -11,8 +11,7 @@ author: Chris
 date: '2021-08-10'
 category: books
 tags:
-- Historical fiction
-- Fiction
+- History
 status: PUBLISHED
 imageUrl: articles/images/22-june-1941-or-how-the-great-patriotic-war-began-mark-solonin/1793911008105-0-book-cover.jpg
 ---
