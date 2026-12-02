@@ -11,8 +11,7 @@ author: Chris
 date: '2024-04-27'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Psychology
 status: PUBLISHED
 imageUrl: articles/images/the-highly-sensitive-man-tom-falkenstein/1795027449524-0-book-cover.jpg
 ---
