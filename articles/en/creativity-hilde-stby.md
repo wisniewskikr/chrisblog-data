@@ -9,8 +9,8 @@ author: Chris
 date: '2023-05-31'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Neuroscience
+- Psychology
 status: PUBLISHED
 imageUrl: articles/images/creativity-hilde-stby/1794315799698-0-book-cover.jpg
 ---
