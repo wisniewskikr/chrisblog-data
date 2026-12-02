@@ -1,5 +1,5 @@
 ---
-title: The Source. How to Change Your Life for the Better – Tara Swart
+title: 'The Source: Open Your Mind, Change Your Life – Tara Swart'
 description: |-
   Harness the Source and unlock your true potential!
 
