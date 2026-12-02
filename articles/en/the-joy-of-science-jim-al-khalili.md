@@ -1,5 +1,5 @@
 ---
-title: The Joy Of Science – Jim Al-Khalili
+title: The Joy of Science – Jim Al-Khalili
 description: |-
   A quantum physicist and BBC presenter reveals how eight lessons from the heart of science can help us live life more fully.
 
