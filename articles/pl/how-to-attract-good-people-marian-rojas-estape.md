@@ -9,7 +9,8 @@ author: Chris
 date: '2023-11-23'
 category: books
 tags:
-- Poradniki
+- Relacje
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/how-to-attract-good-people-marian-rojas-estape/1794591688792-0-book-cover.jpg
 ---
