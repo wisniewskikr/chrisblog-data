@@ -13,7 +13,7 @@ date: '2024-08-08'
 category: books
 tags:
 - History
-- Popular science
+- Sociology
 status: PUBLISHED
 imageUrl: articles/images/the-square-and-the-tower-niall-ferguson/1795024983427-0-book-cover.jpg
 ---
