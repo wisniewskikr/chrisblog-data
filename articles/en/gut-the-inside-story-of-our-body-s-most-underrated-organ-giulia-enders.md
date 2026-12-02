@@ -13,8 +13,8 @@ author: Chris
 date: '2022-07-12'
 category: books
 tags:
-- Health, medicine
-- Popular science
+- Health
+- Biology
 status: PUBLISHED
 imageUrl: articles/images/gut-the-inside-story-of-our-body-s-most-underrated-organ-giulia-enders/1794324310258-0-book-cover.jpg
 ---
