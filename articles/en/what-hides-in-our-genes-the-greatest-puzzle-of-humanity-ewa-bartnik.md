@@ -12,7 +12,7 @@ author: Chris
 date: '2021-04-14'
 category: books
 tags:
-- Popular science
+- Genetics
 status: PUBLISHED
 imageUrl: articles/images/what-hides-in-our-genes-the-greatest-puzzle-of-humanity-ewa-bartnik/1794315336090-0-book-cover.jpg
 ---
