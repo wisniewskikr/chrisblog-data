@@ -11,7 +11,6 @@ date: '2025-04-02'
 category: books
 tags:
 - History
-- Popular science
 status: PUBLISHED
 imageUrl: articles/images/serfdom-the-true-history-of-polish-slavery-kamil-janicki/1794595154977-0-book-cover.jpg
 ---
