@@ -15,8 +15,8 @@ author: Chris
 date: '2021-11-28'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/learned-optimism-martin-e-p-seligman/1794594927542-0-book-cover.jpg
 ---
