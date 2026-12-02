@@ -14,8 +14,7 @@ author: Chris
 date: '2021-12-29'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/black-and-white-thinking-kevin-dutton/1794497896965-0-book-cover.jpg
 ---
