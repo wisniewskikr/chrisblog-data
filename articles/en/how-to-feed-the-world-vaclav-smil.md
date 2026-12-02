@@ -1,5 +1,5 @@
 ---
-title: How To Feed The World – Vaclav Smil
+title: How to Feed the World – Vaclav Smil
 description: |-
   We have never had to feed as many people as we do today.
 
