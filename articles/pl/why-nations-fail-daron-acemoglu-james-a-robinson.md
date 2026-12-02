@@ -9,8 +9,8 @@ author: Chris
 date: '2024-07-01'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Ekonomia
+- Historia
 status: PUBLISHED
 imageUrl: articles/images/why-nations-fail-daron-acemoglu-james-a-robinson/1794319685053-0-book-cover.jpg
 ---
