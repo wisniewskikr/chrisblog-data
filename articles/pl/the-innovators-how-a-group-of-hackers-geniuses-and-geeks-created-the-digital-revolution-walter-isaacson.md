@@ -10,8 +10,8 @@ author: Chris
 date: '2023-12-05'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Technologia
+- Historia
 status: PUBLISHED
 imageUrl: articles/images/the-innovators-how-a-group-of-hackers-geniuses-and-geeks-created-the-digital-revolution-walter-isaacson/1794328561362-0-book-cover.jpg
 ---
