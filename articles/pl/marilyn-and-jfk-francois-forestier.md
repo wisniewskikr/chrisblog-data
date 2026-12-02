@@ -8,8 +8,8 @@ author: Chris
 date: '2026-06-22'
 category: books
 tags:
-- Biografia, autobiografia, pamiętnik
-- Literatura faktu
+- Biografia
+- Historia
 status: PUBLISHED
 imageUrl: articles/images/marilyn-and-jfk-francois-forestier/1794321165426-0-book-cover.jpg
 ---
