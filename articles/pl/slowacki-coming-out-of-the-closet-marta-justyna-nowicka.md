@@ -12,8 +12,7 @@ author: Chris
 date: '2025-12-20'
 category: books
 tags:
-- Biografia, autobiografia, pamiętnik
-- Literatura faktu
+- Biografia
 status: PUBLISHED
 imageUrl: articles/images/slowacki-coming-out-of-the-closet-marta-justyna-nowicka/1795025424183-0-book-cover.jpg
 ---
