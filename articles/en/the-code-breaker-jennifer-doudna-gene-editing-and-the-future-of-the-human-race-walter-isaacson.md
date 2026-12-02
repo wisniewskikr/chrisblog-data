@@ -10,8 +10,8 @@ author: Chris
 date: '2023-10-08'
 category: books
 tags:
-- Biography, autobiography, memoir
-- Non-fiction
+- Genetics
+- Biography
 status: PUBLISHED
 imageUrl: articles/images/the-code-breaker-jennifer-doudna-gene-editing-and-the-future-of-the-human-race-walter-isaacson/1794492007508-0-book-cover.jpg
 ---
