@@ -9,8 +9,7 @@ author: Chris
 date: '2026-03-26'
 category: books
 tags:
-- Biography, autobiography, memoir
-- Non-fiction
+- Biography
 status: PUBLISHED
 imageUrl: articles/images/prus-the-hidden-life-of-a-writer-iwona-kienzler/1794491758166-0-book-cover.jpg
 ---
