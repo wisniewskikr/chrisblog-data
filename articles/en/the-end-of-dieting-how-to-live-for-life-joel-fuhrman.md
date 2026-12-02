@@ -9,8 +9,8 @@ author: Chris
 date: '2026-08-11'
 category: books
 tags:
-- Health, medicine
-- Popular science
+- Nutrition
+- Health
 status: PUBLISHED
 imageUrl: articles/images/the-end-of-dieting-how-to-live-for-life-joel-fuhrman/1794492151944-0-book-cover.jpg
 ---
