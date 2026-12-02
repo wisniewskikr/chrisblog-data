@@ -11,7 +11,8 @@ author: Chris
 date: '2022-03-07'
 category: books
 tags:
-- Self-help / how-to guides
+- Psychology
+- Self-development
 status: PUBLISHED
 imageUrl: articles/images/world-of-yes-win-friends-gain-robert-b-cialdini-noah-goldstein-steve-martin/1795026126674-0-book-cover.jpg
 ---
