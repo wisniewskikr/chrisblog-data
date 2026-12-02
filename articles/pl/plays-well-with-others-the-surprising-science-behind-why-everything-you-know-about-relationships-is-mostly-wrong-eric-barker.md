@@ -12,8 +12,8 @@ author: Chris
 date: '2024-01-19'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Relacje
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/plays-well-with-others-the-surprising-science-behind-why-everything-you-know-about-relationships-is-mostly-wrong-eric-barker/1794490898012-0-book-cover.jpg
 ---
