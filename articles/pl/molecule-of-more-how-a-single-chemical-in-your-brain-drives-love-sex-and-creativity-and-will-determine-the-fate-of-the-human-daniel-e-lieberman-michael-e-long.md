@@ -17,7 +17,8 @@ author: Chris
 date: '2023-07-07'
 category: books
 tags:
-- Popularnonaukowa
+- Neuronauka
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/molecule-of-more-how-a-single-chemical-in-your-brain-drives-love-sex-and-creativity-and-will-determine-the-fate-of-the-human-daniel-e-lieberman-michael-e-long/1794497580750-0-book-cover.jpg
 ---
