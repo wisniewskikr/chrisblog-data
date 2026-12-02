@@ -13,7 +13,8 @@ author: Chris
 date: '2021-09-27'
 category: books
 tags:
-- Popularnonaukowa
+- Biologia
+- Neuronauka
 status: PUBLISHED
 imageUrl: articles/images/homo-biologicus-how-biology-explains-human-nature-pier-vincenzo-piazza/1794324465295-0-book-cover.jpg
 ---
