@@ -9,7 +9,6 @@ date: '2025-03-13'
 category: books
 tags:
 - Historia
-- Popularnonaukowa
 status: PUBLISHED
 imageUrl: articles/images/troublemaking-the-true-history-of-the-polish-nobility-kamil-janicki/1795027087480-0-book-cover.jpg
 ---
