@@ -13,7 +13,8 @@ author: Chris
 date: '2022-01-05'
 category: books
 tags:
-- Popularnonaukowa
+- Neuronauka
+- Biologia
 status: PUBLISHED
 imageUrl: articles/images/the-strange-order-of-things-life-feeling-and-the-making-of-cultures-antonio-damasio/1794320245619-0-book-cover.jpg
 ---
