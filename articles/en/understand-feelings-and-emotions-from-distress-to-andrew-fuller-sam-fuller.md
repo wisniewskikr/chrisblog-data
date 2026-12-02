@@ -263,4 +263,4 @@ imageUrl: articles/images/understand-feelings-and-emotions-from-distress-to-andr
 
 # Link
 
-Link to the book: [Zrozumieć uczucia i emocje Od utrapienia do ukojenia](https://lubimyczytac.pl/ksiazka/5027121/zrozumiec-uczucia-i-emocje-od-utrapienia-do-ukojenia)
+Link to the book: [Zrozumieć uczucia i emocje. Od utrapienia do ukojenia](https://lubimyczytac.pl/ksiazka/5027121/zrozumiec-uczucia-i-emocje-od-utrapienia-do-ukojenia)
