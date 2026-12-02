@@ -12,7 +12,8 @@ author: Chris
 date: '2024-03-25'
 category: books
 tags:
-- Popular science
+- Physics
+- Astronomy
 status: PUBLISHED
 imageUrl: articles/images/fear-of-a-black-universe-an-outsider-s-guide-to-the-future-of-physics-stephon-alexander/1794496208443-0-book-cover.jpg
 ---
