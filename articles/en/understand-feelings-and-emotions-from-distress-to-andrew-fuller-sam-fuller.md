@@ -1,6 +1,6 @@
 ---
-title: Understand Feelings and Emotions From Distress to Relief – Andrew Fuller, Sam
-  Fuller
+title: 'Understand Feelings and Emotions: From Distress to Relief – Andrew Fuller,
+  Sam Fuller'
 description: |-
   Where do feelings come from? What are emotions? How do we read and understand them in ourselves and others?
 
