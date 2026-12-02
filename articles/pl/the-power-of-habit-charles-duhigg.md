@@ -10,8 +10,8 @@ author: Chris
 date: '2026-08-14'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/the-power-of-habit-charles-duhigg/1795025389534-0-book-cover.jpg
 ---
