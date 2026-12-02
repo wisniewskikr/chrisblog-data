@@ -10,8 +10,8 @@ author: Chris
 date: '2025-09-11'
 category: books
 tags:
-- Business, finance
-- Popular science
+- Business
+- Technology
 status: PUBLISHED
 imageUrl: articles/images/zero-to-one-blake-masters-peter-thiel/1795026685345-0-book-cover.jpg
 ---
