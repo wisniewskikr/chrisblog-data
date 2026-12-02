@@ -11,7 +11,8 @@ author: Chris
 date: '2025-02-27'
 category: books
 tags:
-- Self-help / how-to guides
+- Psychology
+- Self-development
 status: PUBLISHED
 imageUrl: articles/images/i-ll-deal-with-it-later-why-we-keep-postponing-things-justyna-titova/1794595446108-0-book-cover.jpg
 ---
