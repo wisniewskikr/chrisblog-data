@@ -13,8 +13,8 @@ author: Chris
 date: '2021-05-02'
 category: books
 tags:
-- Publicystyka literacka, eseje
-- Literatura faktu
+- Filozofia
+- Socjologia
 status: PUBLISHED
 imageUrl: articles/images/21-lessons-for-the-21st-century-yuval-noah-harari/1793730165352-0-book-cover.jpg
 ---
