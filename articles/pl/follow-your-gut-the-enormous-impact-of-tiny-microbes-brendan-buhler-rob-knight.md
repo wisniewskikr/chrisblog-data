@@ -9,8 +9,8 @@ author: Chris
 date: '2021-04-24'
 category: books
 tags:
-- Zdrowie, medycyna
-- Popularnonaukowa
+- Zdrowie
+- Biologia
 status: PUBLISHED
 imageUrl: articles/images/follow-your-gut-the-enormous-impact-of-tiny-microbes-brendan-buhler-rob-knight/1794498069949-0-book-cover.jpg
 ---
