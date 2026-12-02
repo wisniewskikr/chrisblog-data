@@ -15,8 +15,7 @@ author: Chris
 date: '2025-03-21'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Geopolityka
 status: PUBLISHED
 imageUrl: articles/images/eyes-wide-open-poland-s-strategy-for-the-time-of-world-war-jacek-bartosiak/1794594435883-0-book-cover.jpg
 ---
