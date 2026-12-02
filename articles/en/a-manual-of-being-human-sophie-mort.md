@@ -11,8 +11,8 @@ author: Chris
 date: '2022-04-06'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Psychology
+- Self-development
 status: PUBLISHED
 imageUrl: articles/images/a-manual-of-being-human-sophie-mort/1794315478556-0-book-cover.jpg
 ---
