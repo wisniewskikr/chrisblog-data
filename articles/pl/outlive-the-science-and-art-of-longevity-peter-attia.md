@@ -14,7 +14,7 @@ author: Chris
 date: '2024-10-08'
 category: books
 tags:
-- Poradniki
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/outlive-the-science-and-art-of-longevity-peter-attia/1795028538397-0-book-cover.jpg
 ---
