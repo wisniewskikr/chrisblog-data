@@ -11,8 +11,8 @@ author: Chris
 date: '2021-03-25'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
+- Socjologia
 status: PUBLISHED
 imageUrl: articles/images/why-we-work-barry-schwartz/1794319788374-0-book-cover.jpg
 ---
