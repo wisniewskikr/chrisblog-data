@@ -12,8 +12,8 @@ author: Chris
 date: '2025-11-21'
 category: books
 tags:
-- Biografia, autobiografia, pamiętnik
-- Literatura faktu
+- Beletrystyka
+- Biografia
 status: PUBLISHED
 imageUrl: articles/images/the-sound-enchanter-jolanta-szymska-wiercioch-wojciech-wiercioch/1795027660894-0-book-cover.jpg
 ---
