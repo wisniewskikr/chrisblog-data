@@ -10,8 +10,7 @@ author: Chris
 date: '2022-06-23'
 category: books
 tags:
-- Health, medicine
-- Popular science
+- Health
 status: PUBLISHED
 imageUrl: articles/images/a-book-only-for-men-ewa-kempisty-jeznach/1794496076840-0-book-cover.jpg
 ---
