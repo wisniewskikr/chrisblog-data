@@ -14,8 +14,7 @@ author: Chris
 date: '2025-09-18'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Rodzicielstwo
 status: PUBLISHED
 imageUrl: articles/images/when-the-parents-change-everything-changes-seismic-shifts-in-children-s-behaviour-paul-dix/1794315750849-0-book-cover.jpg
 ---
