@@ -11,8 +11,8 @@ author: Chris
 date: '2023-11-15'
 category: books
 tags:
-- Biography, autobiography, memoir
-- Non-fiction
+- Biography
+- Physics
 status: PUBLISHED
 imageUrl: articles/images/einstein-his-life-and-universe-walter-isaacson/1794320399179-0-book-cover.jpg
 ---
