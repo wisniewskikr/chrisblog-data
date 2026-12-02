@@ -13,8 +13,7 @@ author: Chris
 date: '2021-09-11'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/useful-delusions-the-power-and-paradox-of-the-self-bill-mesler-shankar-vedantam/1794595718952-0-book-cover.jpg
 ---
