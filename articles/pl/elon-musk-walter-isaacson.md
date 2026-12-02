@@ -11,8 +11,9 @@ author: Chris
 date: '2024-02-08'
 category: books
 tags:
-- Biografia, autobiografia, pamiętnik
-- Literatura faktu
+- Biografia
+- Biznes
+- Technologia
 status: PUBLISHED
 imageUrl: articles/images/elon-musk-walter-isaacson/1794320727339-0-book-cover.jpg
 ---
