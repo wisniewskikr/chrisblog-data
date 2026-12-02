@@ -9,8 +9,7 @@ author: Chris
 date: '2022-10-22'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Geopolitics
 status: PUBLISHED
 imageUrl: articles/images/the-age-of-unpeace-how-connectivity-causes-conflict-mark-leonard/1795027239018-0-book-cover.jpg
 ---
