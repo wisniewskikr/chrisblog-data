@@ -11,7 +11,7 @@ date: '2024-09-05'
 category: books
 tags:
 - History
-- Popular science
+- Ecology
 status: PUBLISHED
 imageUrl: articles/images/global-crisis-war-climate-change-and-catastrophe-in-the-seventeenth-century-geoffrey-parker/1794323730730-0-book-cover.jpg
 ---
