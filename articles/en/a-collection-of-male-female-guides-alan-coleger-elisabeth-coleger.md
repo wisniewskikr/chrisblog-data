@@ -47,4 +47,4 @@ imageUrl: articles/images/a-collection-of-male-female-guides-alan-coleger-elisab
 
 # Link
 
-Link to the book: [Zbiór poradników damsko męskich](https://lubimyczytac.pl/ksiazka/4924796/zbior-poradnikow-damsko-meskich)
+Link to the book: [Zbiór poradników damsko-męskich](https://lubimyczytac.pl/ksiazka/4924796/zbior-poradnikow-damsko-meskich)
