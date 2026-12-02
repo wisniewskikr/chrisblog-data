@@ -9,8 +9,8 @@ author: Chris
 date: '2022-02-28'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
+- Neuronauka
 status: PUBLISHED
 imageUrl: articles/images/how-the-mind-works-steven-pinker/1794490670843-0-book-cover.jpg
 ---
