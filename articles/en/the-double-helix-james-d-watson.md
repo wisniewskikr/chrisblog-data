@@ -13,9 +13,9 @@ author: Chris
 date: '2023-10-24'
 category: books
 tags:
-- Popular science
-- Biography, autobiography, memoir
-- Natural sciences (physics, chemistry, biology, etc.)
+- Genetics
+- Biology
+- Biography
 status: PUBLISHED
 imageUrl: articles/images/the-double-helix-james-d-watson/1796234672313-0-book-cover.jpg
 ---
