@@ -13,7 +13,7 @@ author: Chris
 date: '2025-04-10'
 category: books
 tags:
-- Popular science
+- Ecology
 status: PUBLISHED
 imageUrl: articles/images/inconspicuous-consumption-tatiana-schlossberg/1795026898875-0-book-cover.jpg
 ---
