@@ -1,11 +1,9 @@
 ---
 title: The Miracle Pill – Peter Walker
-description: Peter Walker, author of "How Cycling Can Save the World", turns his attention
-  to physical activity in urban life. The titular "miracle pill" is movement — free,
-  simple, and available to everyone, yet almost entirely eliminated from our daily
-  lives over the past few decades. Through interviews with doctors, scientists, architects,
-  and policymakers, Walker explores how to bring more movement back into the modern
-  world.
+description: |-
+  Following his acclaimed "How Cycling Can Save the World", Peter Walker turns to movement (physical activity) in the city. What is the "miracle pill" of the title, with health benefits so vast that, if it were made into a drug, it would be the most valuable medicine in the world? The answer is movement — and the good news is that it is free, easy and available to everyone.
+
+  For millennia, daily exertion was an inseparable part of our lives, but in just a few decades it has been all but eliminated. This book is a chronicle of that very modern and largely unexamined disaster, and the story of the people trying to reverse it.
 rating: 3
 author: Chris
 date: '2024-03-16'
@@ -22,7 +20,7 @@ imageUrl: articles/images/the-miracle-pill-peter-walker/1794851387318-0-book-cov
 - 150 minutes of moderate activity or 75 minutes of vigorous activity
 - Daily goal for children under 5: 3 hours; over 5: 1 hour
 
-### 1. The long-term lack of a daily dose of movement
+## 1. The long-term lack of a daily dose of movement
 - Homo sapiens appeared approximately 312,000 years ago; agriculture began around 12,000 years ago
 - Bone density is shaped by physical activity during childhood and adolescence
 - The Amish take between 14,000 and 18,000 steps a day; the average Canadian takes around 5,000 steps
