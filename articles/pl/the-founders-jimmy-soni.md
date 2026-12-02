@@ -14,8 +14,8 @@ author: Chris
 date: '2024-07-12'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Biznes
+- Technologia
 status: PUBLISHED
 imageUrl: articles/images/the-founders-jimmy-soni/1795027781710-0-book-cover.jpg
 ---
