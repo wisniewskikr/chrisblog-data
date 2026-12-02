@@ -11,7 +11,8 @@ author: Chris
 date: '2022-11-27'
 category: books
 tags:
-- Popularnonaukowa
+- Psychologia
+- Filozofia
 status: PUBLISHED
 imageUrl: articles/images/rationality-what-it-is-why-it-seems-scarce-why-it-matters-steven-pinker/1794851116276-0-book-cover.jpg
 ---
