@@ -9,8 +9,7 @@ author: Chris
 date: '2023-11-11'
 category: books
 tags:
-- Publicystyka literacka, eseje
-- Literatura faktu
+- Geopolityka
 status: PUBLISHED
 imageUrl: articles/images/the-best-place-in-the-world-where-east-collides-with-west-jacek-bartosiak/1794498185872-0-book-cover.jpg
 ---
