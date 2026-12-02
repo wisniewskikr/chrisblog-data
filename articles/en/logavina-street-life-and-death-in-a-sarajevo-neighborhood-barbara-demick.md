@@ -15,7 +15,7 @@ date: '2022-09-20'
 category: books
 tags:
 - Reportage
-- Non-fiction
+- History
 status: PUBLISHED
 imageUrl: articles/images/logavina-street-life-and-death-in-a-sarajevo-neighborhood-barbara-demick/1795026946103-0-book-cover.jpg
 ---
