@@ -11,8 +11,7 @@ author: Chris
 date: '2024-09-28'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/why-does-the-world-need-psychotherapy-bogdan-de-barbaro/1794595220813-0-book-cover.jpg
 ---
