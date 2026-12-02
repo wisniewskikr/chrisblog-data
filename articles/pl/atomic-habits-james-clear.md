@@ -11,7 +11,8 @@ author: Chris
 date: '2026-07-31'
 category: books
 tags:
-- Poradniki
+- Rozwój osobisty
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/atomic-habits-james-clear/1794314813578-0-book-cover.jpg
 ---
