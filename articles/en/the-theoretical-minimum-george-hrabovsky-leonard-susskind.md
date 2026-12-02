@@ -10,8 +10,7 @@ author: Chris
 date: '2024-04-17'
 category: books
 tags:
-- Astronomy, astrophysics
-- Popular science
+- Physics
 status: PUBLISHED
 imageUrl: articles/images/the-theoretical-minimum-george-hrabovsky-leonard-susskind/1795026459308-0-book-cover.jpg
 ---
