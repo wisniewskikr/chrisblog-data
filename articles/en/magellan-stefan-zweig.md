@@ -9,8 +9,8 @@ author: Chris
 date: '2026-10-09'
 category: books
 tags:
-- Biography, autobiography, memoir
-- Non-fiction
+- Biography
+- History
 status: PUBLISHED
 imageUrl: articles/images/magellan-stefan-zweig/1794496659016-0-book-cover.jpg
 ---
