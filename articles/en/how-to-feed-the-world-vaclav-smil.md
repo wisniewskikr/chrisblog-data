@@ -17,8 +17,8 @@ author: Chris
 date: '2026-10-15'
 category: books
 tags:
-- Reportage
-- Non-fiction
+- Ecology
+- History
 status: PUBLISHED
 imageUrl: articles/images/how-to-feed-the-world-vaclav-smil/1795025564390-0-book-cover.jpg
 ---
