@@ -13,8 +13,7 @@ author: Chris
 date: '2021-12-29'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Psychology
 status: PUBLISHED
 imageUrl: articles/images/black-and-white-thinking-kevin-dutton/1794497896965-0-book-cover.jpg
 ---
