@@ -11,8 +11,7 @@ author: Chris
 date: '2025-12-15'
 category: books
 tags:
-- Biografia, autobiografia, pamiętnik
-- Literatura faktu
+- Biografia
 status: PUBLISHED
 imageUrl: articles/images/henryk-sienkiewicz-dandy-and-celebrity-iwona-kienzler/1794324029898-0-book-cover.jpg
 ---
