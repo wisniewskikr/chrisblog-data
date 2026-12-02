@@ -13,7 +13,8 @@ author: Chris
 date: '2021-11-06'
 category: books
 tags:
-- Popular science
+- Economics
+- Ecology
 status: PUBLISHED
 imageUrl: articles/images/less-is-more-how-degrowth-will-save-the-world-jason-hickel/1794497313367-0-book-cover.jpg
 ---
