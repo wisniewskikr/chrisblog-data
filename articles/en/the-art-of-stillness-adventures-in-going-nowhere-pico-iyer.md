@@ -9,8 +9,7 @@ author: Chris
 date: '2021-03-28'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Spirituality
 status: PUBLISHED
 imageUrl: articles/images/the-art-of-stillness-adventures-in-going-nowhere-pico-iyer/1795026275184-0-book-cover.jpg
 ---
