@@ -1,5 +1,6 @@
 ---
-title: The Double Helix – James D. Watson
+title: 'The Double Helix: A Personal Account of the Discovery of the Structure of
+  DNA – James D. Watson'
 description: A brilliant, anecdote-filled account of how what may be the greatest
   scientific discovery of the 20th century came about — the deciphering of the DNA
   molecule's structure. In a dramatic race with a Nobel Prize at stake, 23-year-old
