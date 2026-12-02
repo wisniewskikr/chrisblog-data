@@ -12,7 +12,7 @@ author: Chris
 date: '2026-07-10'
 category: books
 tags:
-- Self-help / how-to guides
+- Self-development
 status: PUBLISHED
 imageUrl: articles/images/jak-zyc-aby-nie-zalowac-pozytywnosc-na-codzien-alina-adamowicz-karolina-nowakowska/1794252493539-0-book-cover.jpg
 ---
