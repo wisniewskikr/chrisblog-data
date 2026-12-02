@@ -10,7 +10,8 @@ author: Chris
 date: '2022-05-27'
 category: books
 tags:
-- Poradniki
+- Neuronauka
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/supercharge-your-brain-james-goodwin/1794319942470-0-book-cover.jpg
 ---
