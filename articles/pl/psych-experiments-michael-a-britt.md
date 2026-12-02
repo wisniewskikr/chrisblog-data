@@ -22,8 +22,7 @@ author: Chris
 date: '2024-03-10'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/psych-experiments-michael-a-britt/1794596017924-0-book-cover.jpg
 ---
