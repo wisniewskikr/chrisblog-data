@@ -9,7 +9,8 @@ author: Chris
 date: '2023-11-26'
 category: books
 tags:
-- Popular science
+- Geopolitics
+- Astronomy
 status: PUBLISHED
 imageUrl: articles/images/the-future-of-geography-tim-marshall/1794595840452-0-book-cover.jpg
 ---
