@@ -12,7 +12,8 @@ author: Chris
 date: '2022-05-11'
 category: books
 tags:
-- Popularnonaukowa
+- Psychologia
+- Relacje
 status: PUBLISHED
 imageUrl: articles/images/explaining-humans-what-science-can-teach-us-about-life-love-and-relationships-camilla-pang/1794329785889-0-book-cover.jpg
 ---
