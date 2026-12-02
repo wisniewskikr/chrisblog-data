@@ -8,7 +8,8 @@ author: Chris
 date: '2024-04-15'
 category: books
 tags:
-- Poradniki
+- Relacje
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/feeling-good-together-david-d-burns/1794851287388-0-book-cover.jpg
 ---
