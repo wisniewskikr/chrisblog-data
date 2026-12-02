@@ -8,8 +8,9 @@ author: Chris
 date: '2023-10-16'
 category: books
 tags:
-- Biografia, autobiografia, pamiętnik
-- Literatura faktu
+- Biografia
+- Technologia
+- Biznes
 status: PUBLISHED
 imageUrl: articles/images/steve-jobs-walter-isaacson/1795026072515-0-book-cover.jpg
 ---
