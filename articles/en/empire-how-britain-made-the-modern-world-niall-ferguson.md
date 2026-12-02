@@ -10,7 +10,6 @@ date: '2024-07-07'
 category: books
 tags:
 - History
-- Popular science
 status: PUBLISHED
 imageUrl: articles/images/empire-how-britain-made-the-modern-world-niall-ferguson/1794591512633-0-book-cover.jpg
 ---
