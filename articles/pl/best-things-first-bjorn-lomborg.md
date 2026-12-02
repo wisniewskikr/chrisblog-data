@@ -14,7 +14,8 @@ author: Chris
 date: '2025-09-26'
 category: books
 tags:
-- Popularnonaukowa
+- Ekonomia
+- Ekologia
 status: PUBLISHED
 imageUrl: articles/images/best-things-first-bjorn-lomborg/1794496491085-0-book-cover.jpg
 ---
