@@ -1,5 +1,5 @@
 ---
-title: Zbiór poradników damsko męskich – Alan Coleger, Elisabeth Coleger
+title: Zbiór poradników damsko-męskich – Alan Coleger, Elisabeth Coleger
 description: |-
   Książka zawiera to, co każdy udany związek potrzebuję do tego, aby móc prowadzić szczęśliwe życie seksualne.
   Opisane są w niej:
