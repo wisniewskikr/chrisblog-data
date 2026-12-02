@@ -12,7 +12,7 @@ author: Chris
 date: '2021-04-04'
 category: books
 tags:
-- Poradniki
+- Relacje
 status: PUBLISHED
 imageUrl: articles/images/normal-bar-the-surprising-secrets-of-happy-couples-and-what-they-reveal-about-creating-a-new-normal-in-your-relationship-chrisanna-northrup-pepper-schwartz-james-witte/1794591321590-0-book-cover.jpg
 ---
