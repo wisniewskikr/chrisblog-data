@@ -15,7 +15,8 @@ author: Chris
 date: '2021-09-26'
 category: books
 tags:
-- Self-help / how-to guides
+- Self-development
+- Neuroscience
 status: PUBLISHED
 imageUrl: articles/images/the-source-how-to-change-your-life-for-the-better-tara-swart/1795027951641-0-book-cover.jpg
 ---
