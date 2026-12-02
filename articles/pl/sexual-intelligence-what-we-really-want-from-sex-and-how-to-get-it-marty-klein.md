@@ -14,7 +14,8 @@ author: Chris
 date: '2024-11-22'
 category: books
 tags:
-- Poradniki
+- Relacje
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/sexual-intelligence-what-we-really-want-from-sex-and-how-to-get-it-marty-klein/1794328895807-0-book-cover.jpg
 ---
