@@ -13,8 +13,7 @@ author: Chris
 date: '2022-03-17'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Geopolityka
 status: PUBLISHED
 imageUrl: articles/images/world-war-iii-is-coming-will-america-abandon-poland-to-russia-jacek-bartosiak-piotr-zychowicz/1794498113135-0-book-cover.jpg
 ---
