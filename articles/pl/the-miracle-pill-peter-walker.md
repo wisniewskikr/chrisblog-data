@@ -9,8 +9,7 @@ author: Chris
 date: '2024-03-16'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/the-miracle-pill-peter-walker/1794851387318-0-book-cover.jpg
 ---
