@@ -76,4 +76,4 @@ imageUrl: articles/images/river-of-genes-a-darwinian-vision-of-life-richard-dawk
 
 # Link
 
-Link do książki: [Rzeka genów Darwinowska wizja życia](https://lubimyczytac.pl/ksiazka/5142891/rzeka-genow-darwinowska-wizja-zycia)
+Link do książki: [Rzeka genów. Darwinowska wizja życia](https://lubimyczytac.pl/ksiazka/5142891/rzeka-genow-darwinowska-wizja-zycia)
