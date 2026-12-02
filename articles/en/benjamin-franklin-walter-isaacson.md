@@ -11,8 +11,8 @@ author: Chris
 date: '2023-10-29'
 category: books
 tags:
-- Biography, autobiography, memoir
-- Non-fiction
+- Biography
+- History
 status: PUBLISHED
 imageUrl: articles/images/benjamin-franklin-walter-isaacson/1794311569056-0-book-cover.jpg
 ---
