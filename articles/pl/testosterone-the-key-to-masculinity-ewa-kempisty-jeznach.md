@@ -8,7 +8,7 @@ author: Chris
 date: '2022-06-30'
 category: books
 tags:
-- Poradniki
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/testosterone-the-key-to-masculinity-ewa-kempisty-jeznach/1795026598866-0-book-cover.jpg
 ---
