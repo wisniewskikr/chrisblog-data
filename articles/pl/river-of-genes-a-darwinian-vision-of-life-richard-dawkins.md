@@ -1,5 +1,5 @@
 ---
-title: Rzeka genów Darwinowska wizja życia – Richard Dawkins
+title: Rzeka genów. Darwinowska wizja życia – Richard Dawkins
 description: |-
   W ten czy inny sposób wszystkie moje książki poświęcone są tej samej historii o niemal nieograniczonym potencjale, jaki niesie darwinowska zasada doboru naturalnego, o ile tylko raz uruchomiony proces samoreplikacji ma szansę rozwijać się na przestrzeni dostatecznie długiego czasu.
   „Rzeka genów” jest dla mnie dalszym ciągiem misji, której się podjąłem. Doprowadzam tu całą opowieść do pozaziemskiej kulminacji, łącznie z rozważaniami na temat zaszczepienia fenomenu samoreplikacji wśród miriadów atomów przestrzeni kosmicznej.
