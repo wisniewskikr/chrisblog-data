@@ -11,8 +11,7 @@ author: Chris
 date: '2021-09-17'
 category: books
 tags:
-- Nauki przyrodnicze (fizyka, chemia, biologia, itd.)
-- Popularnonaukowa
+- Neuronauka
 status: PUBLISHED
 imageUrl: articles/images/incognito-the-secret-lives-of-the-brain-david-eagleman/1794497719711-0-book-cover.jpg
 ---
