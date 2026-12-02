@@ -11,7 +11,7 @@ author: Chris
 date: '2025-02-08'
 category: books
 tags:
-- Popularnonaukowa
+- Fizyka
 status: PUBLISHED
 imageUrl: articles/images/liquid-the-delightful-and-dangerous-substances-that-flow-through-our-lives-mark-miodownik/1794315257300-0-book-cover.jpg
 ---
