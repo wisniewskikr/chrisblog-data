@@ -9,8 +9,8 @@ author: Chris
 date: '2022-01-20'
 category: books
 tags:
-- Zdrowie, medycyna
-- Popularnonaukowa
+- Dietetyka
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/chemistry-in-food-hans-ulrich-grimm/1794315165547-0-book-cover.jpg
 ---
