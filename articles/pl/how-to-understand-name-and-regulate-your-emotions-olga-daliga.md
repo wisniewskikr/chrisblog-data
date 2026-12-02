@@ -8,8 +8,7 @@ author: Chris
 date: '2022-11-02'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/how-to-understand-name-and-regulate-your-emotions-olga-daliga/1794491068516-0-book-cover.jpg
 ---
