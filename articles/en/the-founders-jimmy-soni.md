@@ -1,5 +1,5 @@
 ---
-title: 'The Founders: The Story of Paypal and the Entrepreneurs Who Shaped Silicon
+title: 'The Founders: The Story of PayPal and the Entrepreneurs Who Shaped Silicon
   Valley – Jimmy Soni'
 description: |-
   Finalist of the SABEW Best in Business Book award.
@@ -163,4 +163,4 @@ imageUrl: articles/images/the-founders-jimmy-soni/1795027781710-0-book-cover.jpg
 
 # Link
 
-Link to the book: [Założyciele. Historia PayPala i przedsiębiorców, który tworzyli Dolinę Krzemową](https://lubimyczytac.pl/ksiazka/5116635/zalozyciele-historia-paypala-i-przedsiebiorcow-ktory-tworzyli-doline-krzemowa)
+Link to the book: [Założyciele. Historia PayPala i przedsiębiorców, którzy tworzyli Dolinę Krzemową](https://lubimyczytac.pl/ksiazka/5116635/zalozyciele-historia-paypala-i-przedsiebiorcow-ktory-tworzyli-doline-krzemowa)
