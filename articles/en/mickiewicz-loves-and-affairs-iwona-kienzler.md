@@ -8,8 +8,7 @@ author: Chris
 date: '2026-02-23'
 category: books
 tags:
-- Biography, autobiography, memoir
-- Non-fiction
+- Biography
 status: PUBLISHED
 imageUrl: articles/images/mickiewicz-loves-and-affairs-iwona-kienzler/1794497013875-0-book-cover.jpg
 ---
