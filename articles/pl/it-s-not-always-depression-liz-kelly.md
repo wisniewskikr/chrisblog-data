@@ -9,7 +9,8 @@ author: Chris
 date: '2025-09-01'
 category: books
 tags:
-- Poradniki
+- Psychologia
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/it-s-not-always-depression-liz-kelly/1794491635627-0-book-cover.jpg
 ---
