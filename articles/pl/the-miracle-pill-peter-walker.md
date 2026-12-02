@@ -20,7 +20,7 @@ imageUrl: articles/images/the-miracle-pill-peter-walker/1794851387318-0-book-cov
 - 150 minut aktywności umiarkowanej lub 75 minut aktywności intensywnej
 - Cel dzienny dziecka poniżej 5 lat: 3 godziny; powyżej 5 lat: 1 godzina
 
-### 1. Długotrwały brak codziennej dawki ruchu
+## 1. Długotrwały brak codziennej dawki ruchu
 - Homo sapiens pojawił się około 312 tysięcy lat temu; rolnictwo – około 12 tysięcy lat temu
 - Gęstość kości kształtuje się przez aktywność fizyczną w dzieciństwie i okresie dojrzewania
 - Amisze wykonują od 14 do 18 tysięcy kroków dziennie; przeciętny Kanadyjczyk – około 5 tysięcy kroków
