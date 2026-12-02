@@ -12,8 +12,8 @@ author: Chris
 date: '2020-12-17'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Socjologia
+- Ekonomia
 status: PUBLISHED
 imageUrl: articles/images/factfulness-ten-reasons-we-re-wrong-about-the-world-and-why-things-are-better-than-you-think-hans-rosling/1794321010446-0-book-cover.jpg
 ---
