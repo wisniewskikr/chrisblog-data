@@ -9,8 +9,7 @@ author: Chris
 date: '2026-08-30'
 category: books
 tags:
-- Biznes, finanse
-- Popularnonaukowa
+- Finanse osobiste
 status: PUBLISHED
 imageUrl: articles/images/rich-dad-poor-dad-robert-kiyosaki/1794311901988-0-book-cover.jpg
 ---
