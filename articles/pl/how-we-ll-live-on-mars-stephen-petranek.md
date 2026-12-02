@@ -11,7 +11,8 @@ author: Chris
 date: '2022-01-06'
 category: books
 tags:
-- Popularnonaukowa
+- Astronomia
+- Technologia
 status: PUBLISHED
 imageUrl: articles/images/how-we-ll-live-on-mars-stephen-petranek/1794328968849-0-book-cover.jpg
 ---
