@@ -10,8 +10,7 @@ author: Chris
 date: '2025-07-18'
 category: books
 tags:
-- Literatura młodzieżowa
-- Beletrystyka
+- Historia
 status: PUBLISHED
 imageUrl: articles/images/unstoppable-us-volume-2-why-the-world-isn-yuval-noah-harari-ricard-zaplana-ruiz/1794594314163-0-book-cover.jpg
 ---
