@@ -9,7 +9,8 @@ author: Chris
 date: '2024-06-14'
 category: books
 tags:
-- Self-help / how-to guides
+- Psychology
+- Self-development
 status: PUBLISHED
 imageUrl: articles/images/enamorate-de-ti-walter-riso/1794497171259-0-book-cover.jpg
 ---
