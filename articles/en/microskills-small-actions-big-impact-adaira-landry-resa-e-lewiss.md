@@ -10,7 +10,8 @@ author: Chris
 date: '2025-08-03'
 category: books
 tags:
-- Self-help / how-to guides
+- Self-development
+- Business
 status: PUBLISHED
 imageUrl: articles/images/microskills-small-actions-big-impact-adaira-landry-resa-e-lewiss/1794497081626-0-book-cover.jpg
 ---
