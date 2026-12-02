@@ -9,7 +9,8 @@ author: Chris
 date: '2021-03-23'
 category: books
 tags:
-- Popularnonaukowa
+- Religia
+- Filozofia
 status: PUBLISHED
 imageUrl: articles/images/the-god-delusion-richard-dawkins/1794311794491-0-book-cover.jpg
 ---
