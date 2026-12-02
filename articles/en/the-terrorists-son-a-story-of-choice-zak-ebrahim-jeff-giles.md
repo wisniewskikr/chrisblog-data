@@ -11,8 +11,7 @@ author: Chris
 date: '2021-03-26'
 category: books
 tags:
-- Reportage
-- Non-fiction
+- Biography
 status: PUBLISHED
 imageUrl: articles/images/the-terrorists-son-a-story-of-choice-zak-ebrahim-jeff-giles/1795026238384-0-book-cover.jpg
 ---
