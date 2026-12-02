@@ -1,5 +1,5 @@
 ---
-title: Założyciele. Historia PayPala i przedsiębiorców, który tworzyli Dolinę Krzemową
+title: Założyciele. Historia PayPala i przedsiębiorców, którzy tworzyli Dolinę Krzemową
   – Jimmy Soni
 description: |-
   Finalista nagrody sabew best in business book.
