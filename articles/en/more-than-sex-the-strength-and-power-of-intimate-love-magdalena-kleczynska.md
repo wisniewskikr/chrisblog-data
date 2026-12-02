@@ -9,7 +9,7 @@ author: Chris
 date: '2024-11-24'
 category: books
 tags:
-- Self-help / how-to guides
+- Relationships
 status: PUBLISHED
 imageUrl: articles/images/more-than-sex-the-strength-and-power-of-intimate-love-magdalena-kleczynska/1795027133200-0-book-cover.jpg
 ---
