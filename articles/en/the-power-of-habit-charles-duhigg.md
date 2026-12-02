@@ -9,8 +9,8 @@ author: Chris
 date: '2026-08-14'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Psychology
+- Self-development
 status: PUBLISHED
 imageUrl: articles/images/the-power-of-habit-charles-duhigg/1795025389534-0-book-cover.jpg
 ---
