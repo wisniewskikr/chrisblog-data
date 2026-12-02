@@ -13,8 +13,8 @@ author: Chris
 date: '2024-08-15'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Relacje
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/the-epidemic-of-loneliness-how-to-build-lasting-bonds-in-the-modern-world-agnieszka-lopatowska-monika-szubrycht/1794320926984-0-book-cover.jpg
 ---
