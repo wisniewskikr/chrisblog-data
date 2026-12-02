@@ -9,8 +9,8 @@ author: Chris
 date: '2023-06-10'
 category: books
 tags:
-- Nauki przyrodnicze (fizyka, chemia, biologia, itd.)
-- Popularnonaukowa
+- Biologia
+- Ekologia
 status: PUBLISHED
 imageUrl: articles/images/a-natural-history-of-the-future-rob-dunn/1794324138210-0-book-cover.jpg
 ---
