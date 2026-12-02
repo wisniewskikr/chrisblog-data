@@ -10,8 +10,8 @@ author: Chris
 date: '2022-07-27'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Historia
+- Technologia
 status: PUBLISHED
 imageUrl: articles/images/x-y-z-the-real-story-of-how-enigma-was-broken-dermot-turing/1795027504886-0-book-cover.jpg
 ---
