@@ -9,8 +9,8 @@ author: Chris
 date: '2023-06-04'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Neuroscience
+- Psychology
 status: PUBLISHED
 imageUrl: articles/images/innate-knowledge-or-what-connects-a-chick-and-a-newborn-giorgio-vallortigara/1795027175369-0-book-cover.jpg
 ---
