@@ -9,8 +9,8 @@ author: Chris
 date: '2024-09-14'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Zdrowie
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/when-the-body-says-no-the-cost-of-hidden-stress-gabor-mate/1794491689457-0-book-cover.jpg
 ---
