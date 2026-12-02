@@ -9,8 +9,7 @@ author: Chris
 date: '2023-12-03'
 category: books
 tags:
-- Nauki przyrodnicze (fizyka, chemia, biologia, itd.)
-- Popularnonaukowa
+- Biologia
 status: PUBLISHED
 imageUrl: articles/images/what-is-life-understand-biology-in-five-steps-paul-nurse/1794315644702-0-book-cover.jpg
 ---
