@@ -13,7 +13,8 @@ author: Chris
 date: '2021-09-01'
 category: books
 tags:
-- Popular science
+- History
+- Technology
 status: PUBLISHED
 imageUrl: articles/images/homo-deus-a-brief-history-of-tomorrow-yuval-noah-harari/1794324562163-0-book-cover.jpg
 ---
