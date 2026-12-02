@@ -8,8 +8,7 @@ author: Chris
 date: '2021-11-29'
 category: books
 tags:
-- Biznes, finanse
-- Popularnonaukowa
+- Biznes
 status: PUBLISHED
 imageUrl: articles/images/invent-and-wander-the-collected-writings-of-jeff-bezos-with-an-jeff-bezos/1794594038942-0-book-cover.jpg
 ---
