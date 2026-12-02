@@ -1,5 +1,6 @@
 ---
-title: Zrozumieć uczucia i emocje Od utrapienia do ukojenia – Andrew Fuller, Sam Fuller
+title: Zrozumieć uczucia i emocje. Od utrapienia do ukojenia – Andrew Fuller, Sam
+  Fuller
 description: |-
   Skąd biorą się uczucia? Czym są emocje? Jak je odczytać i zrozumieć u siebie i innych?  
 
