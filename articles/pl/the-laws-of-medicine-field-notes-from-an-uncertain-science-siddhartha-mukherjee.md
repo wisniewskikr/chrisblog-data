@@ -9,8 +9,7 @@ author: Chris
 date: '2021-05-07'
 category: books
 tags:
-- Zdrowie, medycyna
-- Popularnonaukowa
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/the-laws-of-medicine-field-notes-from-an-uncertain-science-siddhartha-mukherjee/1794595496569-0-book-cover.jpg
 ---
