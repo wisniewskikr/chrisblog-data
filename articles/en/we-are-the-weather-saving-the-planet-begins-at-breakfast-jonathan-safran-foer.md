@@ -12,8 +12,8 @@ author: Chris
 date: '2021-04-08'
 category: books
 tags:
-- Reportage
-- Non-fiction
+- Ecology
+- Nutrition
 status: PUBLISHED
 imageUrl: articles/images/we-are-the-weather-saving-the-planet-begins-at-breakfast-jonathan-safran-foer/1794491810510-0-book-cover.jpg
 ---
