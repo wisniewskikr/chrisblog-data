@@ -9,8 +9,8 @@ author: Chris
 date: '2025-07-25'
 category: books
 tags:
-- Business, finance
-- Popular science
+- Economics
+- Geopolitics
 status: PUBLISHED
 imageUrl: articles/images/kaput-the-end-of-the-german-miracle-wolfgang-munchau/1794491518251-0-book-cover.jpg
 ---
