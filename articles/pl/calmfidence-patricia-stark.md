@@ -9,7 +9,8 @@ author: Chris
 date: '2022-08-15'
 category: books
 tags:
-- Poradniki
+- Rozwój osobisty
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/calmfidence-patricia-stark/1795025725632-0-book-cover.jpg
 ---
