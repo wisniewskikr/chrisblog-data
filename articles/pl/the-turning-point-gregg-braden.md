@@ -13,7 +13,7 @@ author: Chris
 date: '2022-08-23'
 category: books
 tags:
-- Ezoteryka, senniki, horoskopy
+- Duchowość
 status: PUBLISHED
 imageUrl: articles/images/the-turning-point-gregg-braden/1794596302269-0-book-cover.jpg
 ---
