@@ -10,8 +10,8 @@ author: Chris
 date: '2025-07-09'
 category: books
 tags:
-- Reportaż
-- Literatura faktu
+- Historia
+- Technologia
 status: PUBLISHED
 imageUrl: articles/images/nexus-yuval-noah-harari/1794849685096-0-book-cover.jpg
 ---
