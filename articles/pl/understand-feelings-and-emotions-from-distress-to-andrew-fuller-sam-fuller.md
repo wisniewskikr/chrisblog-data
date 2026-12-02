@@ -16,7 +16,7 @@ author: Chris
 date: '2023-06-23'
 category: books
 tags:
-- Poradniki
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/understand-feelings-and-emotions-from-distress-to-andrew-fuller-sam-fuller/1795028062602-0-book-cover.jpg
 ---
