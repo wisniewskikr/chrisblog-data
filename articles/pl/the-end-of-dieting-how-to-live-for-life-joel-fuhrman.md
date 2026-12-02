@@ -8,8 +8,8 @@ author: Chris
 date: '2026-08-11'
 category: books
 tags:
-- Zdrowie, medycyna
-- Popularnonaukowa
+- Dietetyka
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/the-end-of-dieting-how-to-live-for-life-joel-fuhrman/1794492151944-0-book-cover.jpg
 ---
