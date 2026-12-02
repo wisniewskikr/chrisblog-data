@@ -9,8 +9,7 @@ author: Chris
 date: '2023-05-30'
 category: books
 tags:
-- Biznes, finanse
-- Popularnonaukowa
+- Ekonomia
 status: PUBLISHED
 imageUrl: articles/images/edible-economics-a-hungry-economist-explains-the-world-ha-joon-chang/1794320529079-0-book-cover.jpg
 ---
