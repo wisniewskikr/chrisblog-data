@@ -9,8 +9,7 @@ author: Chris
 date: '2026-04-09'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/essentialism-the-disciplined-pursuit-of-less-greg-mckeown/1794496835599-0-book-cover.jpg
 ---
