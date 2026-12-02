@@ -11,8 +11,8 @@ author: Chris
 date: '2023-11-11'
 category: books
 tags:
-- Nauki społeczne (psychologia, socjologia, itd.)
-- Popularnonaukowa
+- Psychologia
+- Ekonomia
 status: PUBLISHED
 imageUrl: articles/images/thinking-fast-and-slow-daniel-kahneman/1794596244900-0-book-cover.jpg
 ---
