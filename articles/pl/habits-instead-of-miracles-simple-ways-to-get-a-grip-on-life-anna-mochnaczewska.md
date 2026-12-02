@@ -14,7 +14,7 @@ author: Chris
 date: '2023-12-28'
 category: books
 tags:
-- Poradniki
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/habits-instead-of-miracles-simple-ways-to-get-a-grip-on-life-anna-mochnaczewska/1794593926053-0-book-cover.jpg
 ---
