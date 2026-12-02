@@ -165,4 +165,4 @@ imageUrl: articles/images/the-founders-jimmy-soni/1795027781710-0-book-cover.jpg
 
 # Link
 
-Link do książki: [Założyciele. Historia PayPala i przedsiębiorców, który tworzyli Dolinę Krzemową](https://lubimyczytac.pl/ksiazka/5116635/zalozyciele-historia-paypala-i-przedsiebiorcow-ktory-tworzyli-doline-krzemowa)
+Link do książki: [Założyciele. Historia PayPala i przedsiębiorców, którzy tworzyli Dolinę Krzemową](https://lubimyczytac.pl/ksiazka/5116635/zalozyciele-historia-paypala-i-przedsiebiorcow-ktory-tworzyli-doline-krzemowa)
