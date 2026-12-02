@@ -11,8 +11,8 @@ author: Chris
 date: '2024-05-06'
 category: books
 tags:
-- Business, finance
-- Popular science
+- Business
+- Psychology
 status: PUBLISHED
 imageUrl: articles/images/decoded-the-science-behind-why-we-buy-phil-barden/1794594482833-0-book-cover.jpg
 ---
