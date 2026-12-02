@@ -12,7 +12,7 @@ author: Chris
 date: '2021-08-22'
 category: books
 tags:
-- Popularnonaukowa
+- Historia
 status: PUBLISHED
 imageUrl: articles/images/sapiens-a-brief-history-of-humankind-yuval-noah-harari/1795025332216-0-book-cover.jpg
 ---
