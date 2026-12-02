@@ -1,6 +1,6 @@
 ---
-title: Zero to One. Notes on Start-ups, or How to Build the Future – Blake Masters,
-  Peter Thiel
+title: 'Zero to One: Notes on Startups, or How to Build the Future – Blake Masters,
+  Peter Thiel'
 description: |-
   The PayPal founder on the behind-the-scenes of the biggest startups.
 
