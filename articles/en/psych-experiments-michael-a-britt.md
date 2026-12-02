@@ -22,8 +22,7 @@ author: Chris
 date: '2024-03-10'
 category: books
 tags:
-- Social sciences (psychology, sociology, etc.)
-- Popular science
+- Psychology
 status: PUBLISHED
 imageUrl: articles/images/psych-experiments-michael-a-britt/1794596017924-0-book-cover.jpg
 ---
