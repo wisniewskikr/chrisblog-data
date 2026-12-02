@@ -11,7 +11,8 @@ author: Chris
 date: '2022-09-25'
 category: books
 tags:
-- Poradniki
+- Psychologia
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/happier-no-matter-what-tal-ben-shahar/1794329287116-0-book-cover.jpg
 ---
