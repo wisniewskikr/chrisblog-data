@@ -11,8 +11,8 @@ author: Chris
 date: '2026-06-30'
 category: books
 tags:
-- Biography, autobiography, memoir
-- Non-fiction
+- Biography
+- History
 status: PUBLISHED
 imageUrl: articles/images/gandhi-an-autobiography-gandhi-m-k/1794323437001-0-book-cover.jpg
 ---
