@@ -9,7 +9,7 @@ author: Chris
 date: '2021-05-27'
 category: books
 tags:
-- Poradniki
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/emotional-intelligence-daniel-goleman/1794328762155-0-book-cover.jpg
 ---
