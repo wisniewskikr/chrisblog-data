@@ -12,8 +12,7 @@ author: Chris
 date: '2025-07-14'
 category: books
 tags:
-- Literatura młodzieżowa
-- Beletrystyka
+- Historia
 status: PUBLISHED
 imageUrl: articles/images/unstoppable-us-volume-1-how-humans-took-yuval-noah-harari-ricard-zaplana-ruiz/1794594249648-0-book-cover.jpg
 ---
