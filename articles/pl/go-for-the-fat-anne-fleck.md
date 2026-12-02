@@ -13,9 +13,8 @@ author: Chris
 date: '2021-07-10'
 category: books
 tags:
-- Poradniki
-- Zdrowie, medycyna
-- Popularnonaukowa
+- Dietetyka
+- Zdrowie
 status: PUBLISHED
 imageUrl: articles/images/go-for-the-fat-anne-fleck/1796149807644-0-book-cover.jpg
 ---
