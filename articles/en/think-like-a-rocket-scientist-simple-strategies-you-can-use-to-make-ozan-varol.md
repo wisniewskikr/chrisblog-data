@@ -10,7 +10,7 @@ author: Chris
 date: '2022-06-19'
 category: books
 tags:
-- Self-help / how-to guides
+- Self-development
 status: PUBLISHED
 imageUrl: articles/images/think-like-a-rocket-scientist-simple-strategies-you-can-use-to-make-ozan-varol/1794594602235-0-book-cover.jpg
 ---
