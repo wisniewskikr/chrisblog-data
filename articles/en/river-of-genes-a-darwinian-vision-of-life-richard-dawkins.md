@@ -1,5 +1,5 @@
 ---
-title: River of Genes A Darwinian Vision of Life – Richard Dawkins
+title: 'River Out of Eden: A Darwinian View of Life – Richard Dawkins'
 description: |-
   In one way or another, all my books are devoted to the same story about the almost unlimited potential carried by the Darwinian principle of natural selection, as long as the process of self-replication, once started, has the chance to develop over a sufficiently long period of time.
   "River Out of Eden" is for me a continuation of the mission I have undertaken. Here I bring the whole story to an extraterrestrial culmination, including reflections on seeding the phenomenon of self-replication among the myriad atoms of cosmic space.
