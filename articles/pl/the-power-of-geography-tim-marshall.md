@@ -13,7 +13,7 @@ author: Chris
 date: '2022-01-16'
 category: books
 tags:
-- Popularnonaukowa
+- Geopolityka
 status: PUBLISHED
 imageUrl: articles/images/the-power-of-geography-tim-marshall/1794595343917-0-book-cover.jpg
 ---
