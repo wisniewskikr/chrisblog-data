@@ -9,7 +9,8 @@ author: Chris
 date: '2024-02-15'
 category: books
 tags:
-- Popularnonaukowa
+- Filozofia
+- Fizyka
 status: PUBLISHED
 imageUrl: articles/images/the-joy-of-science-jim-al-khalili/1794851172183-0-book-cover.jpg
 ---
