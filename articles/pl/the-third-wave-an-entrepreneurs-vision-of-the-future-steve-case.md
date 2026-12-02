@@ -9,8 +9,8 @@ author: Chris
 date: '2021-09-19'
 category: books
 tags:
-- Biznes, finanse
-- Popularnonaukowa
+- Biznes
+- Technologia
 status: PUBLISHED
 imageUrl: articles/images/the-third-wave-an-entrepreneurs-vision-of-the-future-steve-case/1795026737840-0-book-cover.jpg
 ---
