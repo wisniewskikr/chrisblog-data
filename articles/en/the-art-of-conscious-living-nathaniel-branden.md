@@ -1,5 +1,6 @@
 ---
-title: The Art of Conscious Living – Nathaniel Branden
+title: 'The Art of Living Consciously: The Power of Awareness to Transform Everyday
+  Life – Nathaniel Branden'
 description: |-
   "It is not always easy to live consciously. But – looking from a life's perspective – the alternative is far more nightmarish."
 
