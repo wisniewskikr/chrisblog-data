@@ -9,8 +9,7 @@ author: Chris
 date: '2023-06-28'
 category: books
 tags:
-- Nauki przyrodnicze (fizyka, chemia, biologia, itd.)
-- Popularnonaukowa
+- Ekologia
 status: PUBLISHED
 imageUrl: articles/images/how-bad-are-bananas-the-carbon-footprint-of-everything-mike-berners-lee/1795025642671-0-book-cover.jpg
 ---
