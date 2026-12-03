@@ -1,5 +1,6 @@
 ---
-title: How to Change Everything – Naomi Klein, Rebecca Stefoff
+title: 'How to Change Everything: The Young Human''s Guide to Protecting the Planet
+  and Each Other – Naomi Klein, Rebecca Stefoff'
 description: 'The latest book by the well-known journalist, writer and climate activist.
   The first title written specifically for young readers about climate change on our
   planet, co-authored with Rebecca Stefoff. Rising temperatures, fires in the Amazon,
