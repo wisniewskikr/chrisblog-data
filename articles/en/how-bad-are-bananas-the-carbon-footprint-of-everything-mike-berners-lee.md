@@ -1,10 +1,13 @@
 ---
 title: 'How Bad Are Bananas?: The carbon footprint of everything – Mike Berners-Lee'
-description: |-
-  A book based on solid research, containing clear data, reliable statistics and informative charts, while written in an accessible style with a good dose of humor. The author does not tell people what to do or how to live, but raises awareness, encourages discussion and helps readers form their own opinions.
-
-  Greenhouse gas emissions are rising drastically, we are drowning in waste, we are cutting down the lungs of the Earth, and a Mad Max-style climate apocalypse lurks just around the corner. Do I, do you, have any influence on this?
-rating: 3
+description: "A book based on solid research, containing clear data, reliable statistics\
+  \ and informative charts, while written in an accessible style with a good dose\
+  \ of humor. The author does not tell people what to do or how to live, but raises\
+  \ awareness, encourages discussion and helps readers form their own opinions.\r\n\
+  \r\nGreenhouse gas emissions are rising drastically, we are drowning in waste, we\
+  \ are cutting down the lungs of the Earth, and a Mad Max-style climate apocalypse\
+  \ lurks just around the corner. Do I, do you, have any influence on this?"
+rating: 5
 author: Chris
 date: '2023-06-28'
 category: books
