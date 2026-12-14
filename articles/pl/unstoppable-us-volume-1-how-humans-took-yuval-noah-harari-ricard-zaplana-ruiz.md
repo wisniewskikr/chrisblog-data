@@ -1,13 +1,16 @@
 ---
 title: Niepowstrzymani. Jak przejęliśmy władzę nad światem – Yuval Noah Harari, Ricard
   Zaplana Ruiz
-description: |-
-  Spider-Man, Wonder Woman, Superman, Batman? Nie. Prawdziwym bohaterem jesteś ty i posiadasz fantastyczną supermoc! Żeby zrozumieć, jaka może być potężna i niebezpieczna, musisz przeczytać tę książkę!
-
-  Ziemią – na każdej szerokości geograficznej: od afrykańskich sawann po czapy lodowe Grenlandii – rządzą ludzie. Ale jak to się stało, że dysponujemy taką potęgą? Yuval Noah Harari, autor bestsellera Sapiens, pokaże wam, że posiadamy wielką siłę, dzięki której wciąż tworzymy najprzeróżniejsze dziwne i tajemnicze rzeczy: od duchów i demonów po rządy i korporacje.
-
-  Jak dzięki ogniowi udało nam się zmniejszyć żołądki? Co gra w piłkę nożną mówi o byciu człowiekiem?
-rating: 3
+description: "Spider-Man, Wonder Woman, Superman, Batman? Nie. Prawdziwym bohaterem\
+  \ jesteś ty i posiadasz fantastyczną supermoc! Żeby zrozumieć, jaka może być potę\
+  żna i niebezpieczna, musisz przeczytać tę książkę!\r\n\r\nZiemią – na każdej szerokoś\
+  ci geograficznej: od afrykańskich sawann po czapy lodowe Grenlandii – rządzą ludzie.\
+  \ Ale jak to się stało, że dysponujemy taką potęgą? Yuval Noah Harari, autor bestsellera\
+  \ Sapiens, pokaże wam, że posiadamy wielką siłę, dzięki której wciąż tworzymy najprzeró\
+  żniejsze dziwne i tajemnicze rzeczy: od duchów i demonów po rządy i korporacje.\r\
+  \n\r\nJak dzięki ogniowi udało nam się zmniejszyć żołądki? Co gra w piłkę nożną\
+  \ mówi o byciu człowiekiem?"
+rating: 5
 author: Chris
 date: '2025-07-14'
 category: books
