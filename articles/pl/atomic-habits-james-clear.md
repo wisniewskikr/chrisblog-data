@@ -1,18 +1,20 @@
 ---
 title: Atomowe nawyki. Drobne zmiany, niezwykłe efekty – James Clear
-description: |-
-  Atomowe nawyki to prosta, sprawdzona metoda kształtowania dobrych nawyków i wyzbywania się złych manier.
-
-  Fundamentem książki jest model nawyków składający się z czterech kroków (wskazówka, pragnienie, reakcja i nagroda) oraz czterech praw zmiany zachowania, które z tych kroków wynikają.
-
-  Przedstawione przeze mnie założenia stanowią zintegrowany model bazujący na naukach kognitywnych i behawioralnych. Moim zdaniem jest to jeden z pierwszych modeli ludzkiego zachowania, który uwzględnia wpływ na nawyki zarówno bodźców zewnętrznych, jak i wewnętrznych emocji.
-rating: 3
+description: "Atomowe nawyki to prosta, sprawdzona metoda kształtowania dobrych nawykó\
+  w i wyzbywania się złych manier.\r\n\r\nFundamentem książki jest model nawyków skł\
+  adający się z czterech kroków (wskazówka, pragnienie, reakcja i nagroda) oraz czterech\
+  \ praw zmiany zachowania, które z tych kroków wynikają.\r\n\r\nPrzedstawione przeze\
+  \ mnie założenia stanowią zintegrowany model bazujący na naukach kognitywnych i\
+  \ behawioralnych. Moim zdaniem jest to jeden z pierwszych modeli ludzkiego zachowania,\
+  \ który uwzględnia wpływ na nawyki zarówno bodźców zewnętrznych, jak i wewnętrznych\
+  \ emocji."
+rating: 5
 author: Chris
 date: '2026-07-31'
 category: books
 tags:
-- Rozwój osobisty
 - Psychologia
+- Rozwój osobisty
 status: PUBLISHED
 imageUrl: articles/images/atomic-habits-james-clear/1794314813578-0-book-cover.jpg
 ---
