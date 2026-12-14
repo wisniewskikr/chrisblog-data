@@ -1,11 +1,16 @@
 ---
 title: Niepowstrzymani 2. Dlaczego świat nie jest sprawiedliwy – Yuval Noah Harari,
   Ricard Zaplana Ruiz
-description: |-
-  Epicka przygoda i lekcja historii w jednym! Podana przejrzyście i z humorem. Odkryj wraz z autorem bestsellera Sapiens, dlaczego ludzie są niepowstrzymani!
-  Królowe, królowie i generałowie wypełniają podręczniki po brzegi. Ale skąd oni wszyscy się wzięli? Dlaczego niektórzy z nas mieszkają w pałacach i rządzą, podczas gdy inni muszą sprzątać ich posiadłości i wykonywać rozkazy?
-  W drugim tomie serii dla młodych czytelników uznany filozof i historyk Yuval Noah Harari wyjaśnia, w jaki sposób rewolucja sprzed dziesięciu tysięcy lat wciąż wpływa na nasze życie. Pokazuje, w którym miejscu wszystko poszło nie tak i jak jeszcze możemy to naprawić.
-rating: 3
+description: "Epicka przygoda i lekcja historii w jednym! Podana przejrzyście i z\
+  \ humorem. Odkryj wraz z autorem bestsellera Sapiens, dlaczego ludzie są niepowstrzymani!\r\
+  \nKrólowe, królowie i generałowie wypełniają podręczniki po brzegi. Ale skąd oni\
+  \ wszyscy się wzięli? Dlaczego niektórzy z nas mieszkają w pałacach i rządzą, podczas\
+  \ gdy inni muszą sprzątać ich posiadłości i wykonywać rozkazy?\r\nW drugim tomie\
+  \ serii dla młodych czytelników uznany filozof i historyk Yuval Noah Harari wyjaś\
+  nia, w jaki sposób rewolucja sprzed dziesięciu tysięcy lat wciąż wpływa na nasze\
+  \ życie. Pokazuje, w którym miejscu wszystko poszło nie tak i jak jeszcze możemy\
+  \ to naprawić."
+rating: 5
 author: Chris
 date: '2025-07-18'
 category: books
