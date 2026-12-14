@@ -1,10 +1,15 @@
 ---
 title: Sorry, taki mamy ślad węglowy. Fakty, liczby, procenty – Mike Berners-Lee
-description: |-
-  Książka oparta na solidnych badaniach, zawierająca czytelne dane, rzetelne statystyki oraz pouczające wykresy, a przy tym napisana przystępnie i z dużą dawką humoru. Autor nie mówi ludziom, co mają robić, jak żyć, ale podnosi świadomość, zachęca do dyskusji i pomaga wyrobić sobie własne zdanie.
-
-  Emisja gazów cieplarnianych drastycznie wzrasta, toniemy w śmieciach, wycinamy płuca Ziemi, a tuż za rogiem czai się klimatyczna apokalipsa rodem z Mad Maxa. Czy ja, ty mamy na to wpływ? Mike Berners-Lee uświadamia, jaki ślad węglowy zostawiamy zarówno w skali mikro, w codziennym życiu, jak i w skali makro, produkując, konsumując, a nawet odpoczywając. Sama Ziemia generuje ślad węglowy, np.
-rating: 3
+description: "Książka oparta na solidnych badaniach, zawierająca czytelne dane, rzetelne\
+  \ statystyki oraz pouczające wykresy, a przy tym napisana przystępnie i z dużą dawką\
+  \ humoru. Autor nie mówi ludziom, co mają robić, jak żyć, ale podnosi świadomość\
+  , zachęca do dyskusji i pomaga wyrobić sobie własne zdanie.\r\n\r\nEmisja gazów\
+  \ cieplarnianych drastycznie wzrasta, toniemy w śmieciach, wycinamy płuca Ziemi,\
+  \ a tuż za rogiem czai się klimatyczna apokalipsa rodem z Mad Maxa. Czy ja, ty mamy\
+  \ na to wpływ? Mike Berners-Lee uświadamia, jaki ślad węglowy zostawiamy zarówno\
+  \ w skali mikro, w codziennym życiu, jak i w skali makro, produkując, konsumują\
+  c, a nawet odpoczywając. Sama Ziemia generuje ślad węglowy, np."
+rating: 5
 author: Chris
 date: '2023-06-28'
 category: books
