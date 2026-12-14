@@ -1,19 +1,20 @@
 ---
 title: 'Glucose Revolution: The Life-Changing Power of Balancing Your Blood Sugar
   – Jessie Inchauspé'
-description: |-
-  An international bestseller translated into over forty languages.
-
-  Up to ninety percent of us experience sudden glucose spikes — and have no idea. The symptoms? Food cravings, constant fatigue, brain fog, sleep problems, weakened immunity, acne… And over time, chronic diseases such as type 2 diabetes, cancer, or dementia.
-
-  The author of Glucose Revolution presents groundbreaking scientific discoveries in an accessible way and shows how to take care of your health without making radical changes.
-rating: 3
+description: "An international bestseller translated into over forty languages.\r\n\
+  \r\nUp to ninety percent of us experience sudden glucose spikes — and have no idea.\
+  \ The symptoms? Food cravings, constant fatigue, brain fog, sleep problems, weakened\
+  \ immunity, acne… And over time, chronic diseases such as type 2 diabetes, cancer,\
+  \ or dementia.\r\n\r\nThe author of Glucose Revolution presents groundbreaking scientific\
+  \ discoveries in an accessible way and shows how to take care of your health without\
+  \ making radical changes."
+rating: 5
 author: Chris
 date: '2025-09-28'
 category: books
 tags:
-- Nutrition
 - Health
+- Nutrition
 status: PUBLISHED
 imageUrl: articles/images/glucose-revolution-the-life-changing-power-of-balancing-your-blood-sugar-jessie-inchauspe/1794323884553-0-book-cover.jpg
 ---
