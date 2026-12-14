@@ -1,15 +1,21 @@
 ---
 title: Koniec z dietami. Zacznij cieszyć się życiem – Joel Fuhrman
-description: |-
-  Coraz większy odsetek mieszkańców naszego globu cierpi z powodu otyłości i związanych z nią chorób. Warta wiele miliardów branża dietetyczna nieustannie podsuwa ci nowe, modne diety i oferuje nieskuteczne na dłuższą metę rozwiązania – a wszystko to kosztem twojego zdrowia. W rezultacie tkwisz uwięziony w błędnym kole uzależnień żywieniowych, toksycznego głodu i objadania się.
-  W książce Koniec z dietami doktor Joel Furman demonstruje, jak wyrwać się z tej pułapki raz na zawsze. Udostępnia czytelnikom bezcenne wskazówki żywieniowe i pokazuje, jak dzięki właściwemu odżywianiu się odnaleźć drogę do zdrowszego i szczęśliwszego życia.
-rating: 3
+description: "Coraz większy odsetek mieszkańców naszego globu cierpi z powodu otył\
+  ości i związanych z nią chorób. Warta wiele miliardów branża dietetyczna nieustannie\
+  \ podsuwa ci nowe, modne diety i oferuje nieskuteczne na dłuższą metę rozwiązania\
+  \ – a wszystko to kosztem twojego zdrowia. W rezultacie tkwisz uwięziony w błędnym\
+  \ kole uzależnień żywieniowych, toksycznego głodu i objadania się.\r\nW książce\
+  \ Koniec z dietami doktor Joel Furman demonstruje, jak wyrwać się z tej pułapki\
+  \ raz na zawsze. Udostępnia czytelnikom bezcenne wskazówki żywieniowe i pokazuje,\
+  \ jak dzięki właściwemu odżywianiu się odnaleźć drogę do zdrowszego i szczęśliwszego\
+  \ życia."
+rating: 5
 author: Chris
 date: '2026-08-11'
 category: books
 tags:
-- Dietetyka
 - Zdrowie
+- Dietetyka
 status: PUBLISHED
 imageUrl: articles/images/the-end-of-dieting-how-to-live-for-life-joel-fuhrman/1794492151944-0-book-cover.jpg
 ---
