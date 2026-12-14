@@ -1,16 +1,20 @@
 ---
 title: 'The End of Dieting: How to Live for Life – Joel Fuhrman'
-description: |-
-  An ever-growing percentage of the world's population suffers from obesity and related diseases. The multi-billion-dollar diet industry constantly offers new, trendy diets and ineffective long-term solutions — all at the cost of your health. As a result, you remain trapped in a vicious cycle of food addiction, toxic hunger, and overeating.
-
-  In Eat to Live, Dr. Joel Fuhrman demonstrates how to break free from this trap once and for all. He provides readers with invaluable nutritional guidance and shows how proper eating can lead to a healthier and happier life.
-rating: 3
+description: "An ever-growing percentage of the world's population suffers from obesity\
+  \ and related diseases. The multi-billion-dollar diet industry constantly offers\
+  \ new, trendy diets and ineffective long-term solutions — all at the cost of your\
+  \ health. As a result, you remain trapped in a vicious cycle of food addiction,\
+  \ toxic hunger, and overeating.\r\n\r\nIn Eat to Live, Dr. Joel Fuhrman demonstrates\
+  \ how to break free from this trap once and for all. He provides readers with invaluable\
+  \ nutritional guidance and shows how proper eating can lead to a healthier and happier\
+  \ life."
+rating: 5
 author: Chris
 date: '2026-08-11'
 category: books
 tags:
-- Nutrition
 - Health
+- Nutrition
 status: PUBLISHED
 imageUrl: articles/images/the-end-of-dieting-how-to-live-for-life-joel-fuhrman/1794492151944-0-book-cover.jpg
 ---
