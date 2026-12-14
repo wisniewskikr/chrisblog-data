@@ -1,10 +1,13 @@
 ---
 title: Rich Dad, Poor Dad – Robert Kiyosaki
-description: |-
-  Rich Dad Poor Dad – about what the rich teach their children about money and what the poor and middle class do not know – has been at the top of the world's business bestseller lists for several years. The author, Robert Kiyosaki, opens our eyes to a world we will never learn about in school or at university. Modern education prepares children and young people for life in a world that no longer really exists.
-
-  Rich Dad Poor Dad is a handbook teaching a modern approach to making money.
-rating: 3
+description: "Rich Dad Poor Dad – about what the rich teach their children about money\
+  \ and what the poor and middle class do not know – has been at the top of the world's\
+  \ business bestseller lists for several years. The author, Robert Kiyosaki, opens\
+  \ our eyes to a world we will never learn about in school or at university. Modern\
+  \ education prepares children and young people for life in a world that no longer\
+  \ really exists.\r\n\r\nRich Dad Poor Dad is a handbook teaching a modern approach\
+  \ to making money."
+rating: 5
 author: Chris
 date: '2026-08-30'
 category: books
