@@ -1,18 +1,19 @@
 ---
 title: Atomic Habits – James Clear
-description: |-
-  Atomic Habits is a simple, proven method for building good habits and breaking bad ones.
-
-  The foundation of the book is a habit model consisting of four steps (cue, craving, response, and reward) and four laws of behavior change that follow from these steps.
-
-  The assumptions I present form an integrated model based on cognitive and behavioral sciences. In my opinion, it is one of the first models of human behavior that accounts for the influence of both external stimuli and internal emotions on habits.
-rating: 3
+description: "Atomic Habits is a simple, proven method for building good habits and\
+  \ breaking bad ones.\r\n\r\nThe foundation of the book is a habit model consisting\
+  \ of four steps (cue, craving, response, and reward) and four laws of behavior change\
+  \ that follow from these steps.\r\n\r\nThe assumptions I present form an integrated\
+  \ model based on cognitive and behavioral sciences. In my opinion, it is one of\
+  \ the first models of human behavior that accounts for the influence of both external\
+  \ stimuli and internal emotions on habits."
+rating: 5
 author: Chris
 date: '2026-07-31'
 category: books
 tags:
-- Self-development
 - Psychology
+- Self-development
 status: PUBLISHED
 imageUrl: articles/images/atomic-habits-james-clear/1794314813578-0-book-cover.jpg
 ---
