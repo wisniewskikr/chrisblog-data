@@ -1,16 +1,19 @@
 ---
 title: Thinking, Fast and Slow – Daniel Kahneman
-description: |-
-  Thinking, Fast and Slow – a groundbreaking book by Daniel Kahneman about the workings of the human mind. A bestseller in popular science.
-
-  Are people truly the conscious authors of their own choices and judgments? Can they trust their own thinking, especially the fast kind – intuitive and emotional? It is certainly wiser to rely on slow, analytical thinking. And yet it is hard to avoid the "traps of thinking." This happens even to economists and does not help in making sound decisions…
-rating: 3
+description: "Thinking, Fast and Slow – a groundbreaking book by Daniel Kahneman about\
+  \ the workings of the human mind. A bestseller in popular science.\r\n\r\nAre people\
+  \ truly the conscious authors of their own choices and judgments? Can they trust\
+  \ their own thinking, especially the fast kind – intuitive and emotional? It is\
+  \ certainly wiser to rely on slow, analytical thinking. And yet it is hard to avoid\
+  \ the \"traps of thinking.\" This happens even to economists and does not help in\
+  \ making sound decisions…"
+rating: 5
 author: Chris
 date: '2023-11-11'
 category: books
 tags:
-- Psychology
 - Economics
+- Psychology
 status: PUBLISHED
 imageUrl: articles/images/thinking-fast-and-slow-daniel-kahneman/1794596244900-0-book-cover.jpg
 ---
