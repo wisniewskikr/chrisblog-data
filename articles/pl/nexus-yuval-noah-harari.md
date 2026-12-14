@@ -1,11 +1,16 @@
 ---
 title: Nexus. Krótka historia informacji od epoki kamienia do sztucznej inteligencji
   – Yuval Noah Harari
-description: |-
-  Yuval Noah Harari o ludzkiej podróży od epoki kamienia do ery informacji i o wyborach, których musimy dokonać, by przetrwać.
-
-  W swej nowej książce Harari zachęca nas do zastanowienia się, w jaki sposób przepływ informacji stworzył nasz świat. I dlaczego obecnie mu zagraża. Przez ostatnie sto tysięcy lat my, homo sapiens, osiągnęliśmy ogromną moc. Ale pomimo wszystkich tych odkryć, wynalazków i podbojów dziś tkwimy w głębokim kryzysie, który zagraża istnieniu naszego gatunku. Świat stoi na skraju zapaści ekologicznej. Rosną napięcia polityczne. Mnoży się dezinformacja. Pędzimy w erę sztucznej inteligencji – obcej sieci informacyjnej, która grozi nam unicestwieniem.
-rating: 3
+description: "Yuval Noah Harari o ludzkiej podróży od epoki kamienia do ery informacji\
+  \ i o wyborach, których musimy dokonać, by przetrwać.\r\n\r\nW swej nowej książ\
+  ce Harari zachęca nas do zastanowienia się, w jaki sposób przepływ informacji stworzył\
+  \ nasz świat. I dlaczego obecnie mu zagraża. Przez ostatnie sto tysięcy lat my,\
+  \ homo sapiens, osiągnęliśmy ogromną moc. Ale pomimo wszystkich tych odkryć, wynalazkó\
+  w i podbojów dziś tkwimy w głębokim kryzysie, który zagraża istnieniu naszego gatunku.\
+  \ Świat stoi na skraju zapaści ekologicznej. Rosną napięcia polityczne. Mnoży się\
+  \ dezinformacja. Pędzimy w erę sztucznej inteligencji – obcej sieci informacyjnej,\
+  \ która grozi nam unicestwieniem."
+rating: 5
 author: Chris
 date: '2025-07-09'
 category: books
