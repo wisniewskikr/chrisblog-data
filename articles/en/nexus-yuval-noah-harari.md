@@ -1,11 +1,16 @@
 ---
 title: Nexus. A Brief History of Information Networks from the Stone Age to AI – Yuval
   Noah Harari
-description: |-
-  Yuval Noah Harari on humanity's journey from the Stone Age to the information era and the choices we must make to survive.
-
-  In his new book, Harari invites us to reflect on how the flow of information has shaped our world — and why it now threatens it. Over the past hundred thousand years, we, Homo sapiens, have achieved enormous power. But despite all our discoveries, inventions and conquests, we now find ourselves in a deep crisis that threatens our species. The world stands on the brink of ecological collapse. Political tensions are rising. Disinformation is multiplying. We are racing into the age of artificial intelligence — an alien information network that threatens to destroy us.
-rating: 3
+description: "Yuval Noah Harari on humanity's journey from the Stone Age to the information\
+  \ era and the choices we must make to survive.\r\n\r\nIn his new book, Harari invites\
+  \ us to reflect on how the flow of information has shaped our world — and why it\
+  \ now threatens it. Over the past hundred thousand years, we, Homo sapiens, have\
+  \ achieved enormous power. But despite all our discoveries, inventions and conquests,\
+  \ we now find ourselves in a deep crisis that threatens our species. The world stands\
+  \ on the brink of ecological collapse. Political tensions are rising. Disinformation\
+  \ is multiplying. We are racing into the age of artificial intelligence — an alien\
+  \ information network that threatens to destroy us."
+rating: 5
 author: Chris
 date: '2025-07-09'
 category: books
