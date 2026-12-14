@@ -1,13 +1,16 @@
 ---
 title: 'Unstoppable Us, Volume 1: How Humans Took Over the World – Yuval Noah Harari,
   Ricard Zaplana Ruiz'
-description: |-
-  Spider-Man, Wonder Woman, Superman, Batman? No. The real hero is you, and you have a fantastic superpower! To understand how powerful and dangerous it can be, you need to read this book!
-
-  Humans rule the Earth at every latitude: from the African savannas to the ice caps of Greenland. But how did we come to have such power? Yuval Noah Harari, author of the bestseller Sapiens, will show you that we possess a great force with which we continually create all kinds of strange and mysterious things: from ghosts and demons to governments and corporations.
-
-  How did fire help us shrink our stomachs? What does playing football say about being human?
-rating: 3
+description: "Spider-Man, Wonder Woman, Superman, Batman? No. The real hero is you,\
+  \ and you have a fantastic superpower! To understand how powerful and dangerous\
+  \ it can be, you need to read this book!\r\n\r\nHumans rule the Earth at every latitude:\
+  \ from the African savannas to the ice caps of Greenland. But how did we come to\
+  \ have such power? Yuval Noah Harari, author of the bestseller Sapiens, will show\
+  \ you that we possess a great force with which we continually create all kinds of\
+  \ strange and mysterious things: from ghosts and demons to governments and corporations.\r\
+  \n\r\nHow did fire help us shrink our stomachs? What does playing football say about\
+  \ being human?"
+rating: 5
 author: Chris
 date: '2025-07-14'
 category: books
