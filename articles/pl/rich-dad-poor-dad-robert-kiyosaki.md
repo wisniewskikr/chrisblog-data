@@ -1,10 +1,13 @@
 ---
 title: Bogaty ojciec, biedny ojciec – Robert Kiyosaki
-description: |-
-  Bogaty ojciec, biedny ojciec – czyli czego bogaci uczą swoje dzieci na temat pieniędzy i o czym nie wiedzą biedni i średnia klasa – od kilku lat utrzymuje się na szczycie światowych bestsellerów biznesu. Autor, Robert Kiyosaki, otwiera nam oczy na świat, jakiego nie poznamy w szkole czy na studiach. Współczesna edukacja przygotowuje dzieci i młodzież do życia w świecie, który tak naprawdę już nie istnieje.
-
-  Książka Bogaty ojciec, biedny ojciec to podręcznik uczący nowoczesnego podejścia do zarabiania pieniędzy.
-rating: 3
+description: "Bogaty ojciec, biedny ojciec – czyli czego bogaci uczą swoje dzieci\
+  \ na temat pieniędzy i o czym nie wiedzą biedni i średnia klasa – od kilku lat utrzymuje\
+  \ się na szczycie światowych bestsellerów biznesu. Autor, Robert Kiyosaki, otwiera\
+  \ nam oczy na świat, jakiego nie poznamy w szkole czy na studiach. Współczesna edukacja\
+  \ przygotowuje dzieci i młodzież do życia w świecie, który tak naprawdę już nie\
+  \ istnieje.\r\n\r\nKsiążka Bogaty ojciec, biedny ojciec to podręcznik uczący nowoczesnego\
+  \ podejścia do zarabiania pieniędzy."
+rating: 5
 author: Chris
 date: '2026-08-30'
 category: books
