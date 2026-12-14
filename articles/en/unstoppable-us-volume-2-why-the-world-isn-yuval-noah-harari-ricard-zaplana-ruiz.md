@@ -1,11 +1,15 @@
 ---
 title: 'Unstoppable Us, Volume 2: Why the World Isn''t Fair – Yuval Noah Harari, Ricard
   Zaplana Ruiz'
-description: |-
-  Epic adventure and a history lesson in one! Presented clearly and with humour. Discover with the author of the bestseller Sapiens why humans are unstoppable!
-  Queens, kings and generals fill textbooks to the brim. But where did they all come from? Why do some of us live in palaces and rule, while others must clean their estates and follow orders?
-  In the second volume of the series for young readers, acclaimed philosopher and historian Yuval Noah Harari explains how a revolution ten thousand years ago still affects our lives today. He shows where it all went wrong and how we can still fix it.
-rating: 3
+description: "Epic adventure and a history lesson in one! Presented clearly and with\
+  \ humour. Discover with the author of the bestseller Sapiens why humans are unstoppable!\r\
+  \nQueens, kings and generals fill textbooks to the brim. But where did they all\
+  \ come from? Why do some of us live in palaces and rule, while others must clean\
+  \ their estates and follow orders?\r\nIn the second volume of the series for young\
+  \ readers, acclaimed philosopher and historian Yuval Noah Harari explains how a\
+  \ revolution ten thousand years ago still affects our lives today. He shows where\
+  \ it all went wrong and how we can still fix it."
+rating: 5
 author: Chris
 date: '2025-07-18'
 category: books
