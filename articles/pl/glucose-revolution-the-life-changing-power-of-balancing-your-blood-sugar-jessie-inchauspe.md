@@ -1,19 +1,20 @@
 ---
 title: Glukozowa rewolucja. Kontroluj poziom cukru we krwi, odzyskaj energię i jedz
   to, na co masz ochotę – Jessie Inchauspé
-description: |-
-  Międzynarodowy bestseller przetłumaczony na ponad czterdzieści języków.
-
-  Nawet dziewięćdziesiąt procent z nas doświadcza gwałtownych skoków glukozy – i nie ma o tym pojęcia. Symptomy? Zachcianki żywieniowe, ciągłe zmęczenie, mgła mózgowa, zaburzenia snu, obniżona odporność, trądzik… A z czasem choroby przewlekłe takie jak cukrzyca typu 2, nowotwory czy demencja.
-
-  Autorka Glukozowej rewolucji w przystępny sposób omawia przełomowe odkrycia naukowe i pokazuje, jak zadbać o zdrowie bez konieczności wprowadzania radykalnych zmian.
-rating: 3
+description: "Międzynarodowy bestseller przetłumaczony na ponad czterdzieści językó\
+  w.\r\n\r\nNawet dziewięćdziesiąt procent z nas doświadcza gwałtownych skoków glukozy\
+  \ – i nie ma o tym pojęcia. Symptomy? Zachcianki żywieniowe, ciągłe zmęczenie, mgł\
+  a mózgowa, zaburzenia snu, obniżona odporność, trądzik… A z czasem choroby przewlekł\
+  e takie jak cukrzyca typu 2, nowotwory czy demencja.\r\n\r\nAutorka Glukozowej rewolucji\
+  \ w przystępny sposób omawia przełomowe odkrycia naukowe i pokazuje, jak zadbać\
+  \ o zdrowie bez konieczności wprowadzania radykalnych zmian."
+rating: 5
 author: Chris
 date: '2025-09-28'
 category: books
 tags:
-- Dietetyka
 - Zdrowie
+- Dietetyka
 status: PUBLISHED
 imageUrl: articles/images/glucose-revolution-the-life-changing-power-of-balancing-your-blood-sugar-jessie-inchauspe/1794323884553-0-book-cover.jpg
 ---
