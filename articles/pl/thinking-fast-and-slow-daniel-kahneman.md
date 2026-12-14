@@ -1,18 +1,21 @@
 ---
 title: Pułapki myślenia. O myśleniu szybkim i wolnym – Daniel Kahneman
-description: |-
-  Pułapki myślenia. O myśleniu szybkim i wolnym – przełomowa książka Daniela Kahnamena o działaniu ludzkiego umysłu. Bestseller w kategorii książek popularnonaukowych.
-
-  Czy ludzie są świadomymi autorami własnych wyborów i osądów? Czy mogą ufać własnemu myśleniu, zwłaszcza temu szybkiemu – intuicyjnemu i emocjonalnemu? Rozważniej jest na pewno zdać się na myślenie wolne, analityczne. A mimo to trudno uniknąć „pułapek myślenia”. Przytrafia się to nawet ekonomistom i nie sprzyja podejmowaniu trafnych decyzji…
-
-  Daniel Kahneman, psycholog, laureat Nagrody Banku Szwecji im. Alfreda Nobla w dziedzinie ekonomii, rozważa te zagadnienia i daje istotny wgląd w mechanizmy ludzkiego mózgu.
-rating: 3
+description: "Pułapki myślenia. O myśleniu szybkim i wolnym – przełomowa książka Daniela\
+  \ Kahnamena o działaniu ludzkiego umysłu. Bestseller w kategorii książek popularnonaukowych.\r\
+  \n\r\nCzy ludzie są świadomymi autorami własnych wyborów i osądów? Czy mogą ufać\
+  \ własnemu myśleniu, zwłaszcza temu szybkiemu – intuicyjnemu i emocjonalnemu? Rozważ\
+  niej jest na pewno zdać się na myślenie wolne, analityczne. A mimo to trudno unikną\
+  ć „pułapek myślenia”. Przytrafia się to nawet ekonomistom i nie sprzyja podejmowaniu\
+  \ trafnych decyzji…\r\n\r\nDaniel Kahneman, psycholog, laureat Nagrody Banku Szwecji\
+  \ im. Alfreda Nobla w dziedzinie ekonomii, rozważa te zagadnienia i daje istotny\
+  \ wgląd w mechanizmy ludzkiego mózgu."
+rating: 5
 author: Chris
 date: '2023-11-11'
 category: books
 tags:
-- Psychologia
 - Ekonomia
+- Psychologia
 status: PUBLISHED
 imageUrl: articles/images/thinking-fast-and-slow-daniel-kahneman/1794596244900-0-book-cover.jpg
 ---
