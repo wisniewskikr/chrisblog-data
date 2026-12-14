@@ -1,15 +1,15 @@
 ---
 title: Żyć dłużej. Nauka o długim życiu w zdrowiu – Peter Attia
-description: |-
-  Bestseller nr 1 „New York Timesa”
-  Ponad milion sprzedanych egzemplarzy
-  Książka, która powinna znaleźć się w każdym domu
-
-  "Książka "Żyć dłużej" całkowicie zmieniła moje podejście do procesu starzenia się. Peter Attia jest jednym z najgenialniejszych ludzi, jakich spotkałem. Zawarł spostrzeżenia na temat całego ludzkiego życia w dziele, które ma szansę być jednym z najważniejszych, jakie kiedykolwiek przeczytacie."
-  Steven D. Levitt, autor bestsellerów „New York Timesa”, współautor "Freakonomii"
-
-  "Peter Attia eksploruje wiedzę naukową dotyczącą nie tylko przedłużenia życia, ale również poprawy jego jakości.
-rating: 3
+description: "Bestseller nr 1 „New York Timesa”\r\nPonad milion sprzedanych egzemplarzy\r\
+  \nKsiążka, która powinna znaleźć się w każdym domu\r\n\r\n\"Książka \"Żyć dłużej\"\
+  \ całkowicie zmieniła moje podejście do procesu starzenia się. Peter Attia jest\
+  \ jednym z najgenialniejszych ludzi, jakich spotkałem. Zawarł spostrzeżenia na temat\
+  \ całego ludzkiego życia w dziele, które ma szansę być jednym z najważniejszych,\
+  \ jakie kiedykolwiek przeczytacie.\"\r\nSteven D. Levitt, autor bestsellerów „New\
+  \ York Timesa”, współautor \"Freakonomii\"\r\n\r\n\"Peter Attia eksploruje wiedzę\
+  \ naukową dotyczącą nie tylko przedłużenia życia, ale również poprawy jego jakoś\
+  ci."
+rating: 5
 author: Chris
 date: '2024-10-08'
 category: books
