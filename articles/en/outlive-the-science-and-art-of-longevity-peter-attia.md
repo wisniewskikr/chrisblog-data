@@ -1,15 +1,13 @@
 ---
 title: 'Outlive: The Science and Art of Longevity – Peter Attia'
-description: |-
-  #1 New York Times Bestseller
-  Over one million copies sold
-  A book that should be in every home
-
-  "Outlive completely changed my approach to the aging process. Peter Attia is one of the most brilliant people I have ever met. He has captured insights about the whole of human life in a work that has a chance to be one of the most important you will ever read."
-  Steven D. Levitt, New York Times bestselling author, co-author of Freakonomics
-
-  "Peter Attia explores the science behind not only extending life, but also improving its quality.
-rating: 3
+description: "#1 New York Times Bestseller\r\nOver one million copies sold\r\nA book\
+  \ that should be in every home\r\n\r\n\"Outlive completely changed my approach to\
+  \ the aging process. Peter Attia is one of the most brilliant people I have ever\
+  \ met. He has captured insights about the whole of human life in a work that has\
+  \ a chance to be one of the most important you will ever read.\"\r\nSteven D. Levitt,\
+  \ New York Times bestselling author, co-author of Freakonomics\r\n\r\n\"Peter Attia\
+  \ explores the science behind not only extending life, but also improving its quality."
+rating: 5
 author: Chris
 date: '2024-10-08'
 category: books
