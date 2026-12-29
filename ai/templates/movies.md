@@ -1,4 +1,5 @@
-TED LECTURE
-
-<ted-author-surname>; <ted-lecture-title>
-<ted-lecture-details>
+<speaker-surname>; <ted-title>
+--- TED LINK (OPTIONAL) ---
+<ted-link>
+--- TED CONTENT ---
+<ted-content>
