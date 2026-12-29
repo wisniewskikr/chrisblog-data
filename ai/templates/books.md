@@ -1,7 +1,5 @@
-BOOK DETAILS
-
-<book-author-surname>; <book-title>
-
-BOOK CONTENT
-
+<author-surname>; <book-title>
+--- BOOK LINK (OPTIONAL) ---
+<book-link>
+--- BOOK CONTENT ---
 <book-content>
