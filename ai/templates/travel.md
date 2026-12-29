@@ -1,3 +1,1 @@
-LINK
-
-* Link to Google Album: <google-album-link>
+<google-album-link>
